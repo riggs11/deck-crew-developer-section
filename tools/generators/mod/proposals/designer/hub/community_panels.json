@@ -1,0 +1,76 @@
+{
+ "base_panel_m": [
+  3.0,
+  2.5
+ ],
+ "tiers": [
+  [
+   46,
+   2,
+   0.06,
+   0.085
+  ],
+  [
+   90,
+   3,
+   0.045,
+   0.065
+  ],
+  [
+   110,
+   3,
+   0.04,
+   0.053
+  ]
+ ],
+ "panels": [
+  {
+   "panel": 1,
+   "title": "COMMUNITY 1",
+   "names": 6,
+   "tier": 1,
+   "columns": 2,
+   "cap_m": 0.06,
+   "pitch_m": 0.085,
+   "rows_per_column": 23,
+   "panel_h_m": 2.5,
+   "texture": [
+    2048,
+    1536
+   ],
+   "grown": false
+  },
+  {
+   "panel": 2,
+   "title": "COMMUNITY 2",
+   "names": 6,
+   "tier": 1,
+   "columns": 2,
+   "cap_m": 0.06,
+   "pitch_m": 0.085,
+   "rows_per_column": 23,
+   "panel_h_m": 2.5,
+   "texture": [
+    2048,
+    1536
+   ],
+   "grown": false
+  },
+  {
+   "panel": 3,
+   "title": "COMMUNITY 3",
+   "names": 6,
+   "tier": 1,
+   "columns": 2,
+   "cap_m": 0.06,
+   "pitch_m": 0.085,
+   "rows_per_column": 23,
+   "panel_h_m": 2.5,
+   "texture": [
+    2048,
+    1536
+   ],
+   "grown": false
+  }
+ ]
+}

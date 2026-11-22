@@ -1,0 +1,277 @@
+{
+ "frame": "platform coordinates; pad centre, z 1.5 cm above the ground, yaw 0 (text up = north)",
+ "pads": [
+  {
+   "destination": "gun_range",
+   "console": [
+    0.0,
+    76.0
+   ],
+   "pad": [
+    0.0,
+    70.0
+   ],
+   "offset_m": 6.0,
+   "yaw_deg": 180.0,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "field_range",
+   "console": [
+    74.0,
+    0.0
+   ],
+   "pad": [
+    68.0,
+    0.0
+   ],
+   "offset_m": 6.0,
+   "yaw_deg": 90.0,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "enemy_lineup",
+   "console": [
+    -74.0,
+    78.0
+   ],
+   "pad": [
+    -67.806,
+    71.471
+   ],
+   "offset_m": 9.0,
+   "yaw_deg": -136.507,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "friendly_lineup",
+   "console": [
+    66.0,
+    94.0
+   ],
+   "pad": [
+    64.1,
+    89.908
+   ],
+   "offset_m": null,
+   "yaw_deg": 144.926,
+   "rule": "hub_walls.pad_overrides: slid 0.97 m along the S wall to the gate centre (gate kept 1.5 m from the corner)"
+  },
+  {
+   "destination": "poi_spawn",
+   "console": [
+    120.0,
+    -104.0
+   ],
+   "pad": [
+    112.821,
+    -97.778
+   ],
+   "offset_m": 9.5,
+   "yaw_deg": 49.086,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "poi_lineup",
+   "console": [
+    -70.0,
+    -124.0
+   ],
+   "pad": [
+    -66.559,
+    -117.904
+   ],
+   "offset_m": 7.0,
+   "yaw_deg": -29.445,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "particle_room",
+   "console": [
+    -105.0,
+    104.0
+   ],
+   "pad": [
+    -98.606,
+    97.667
+   ],
+   "offset_m": 9.0,
+   "yaw_deg": -134.726,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "audio_room",
+   "console": [
+    -204.0,
+    96.0
+   ],
+   "pad": [
+    -197.666,
+    96.5
+   ],
+   "offset_m": null,
+   "yaw_deg": -115.201,
+   "rule": "hub_walls.pad_overrides: slid 3.48 m along the E wall to the gate centre (gate kept 1.5 m from the corner)"
+  },
+  {
+   "destination": "lookout_tower",
+   "console": [
+    -170.0,
+    118.0
+   ],
+   "pad": [
+    -166.714,
+    115.719
+   ],
+   "offset_m": 4.0,
+   "yaw_deg": -124.765,
+   "rule": "from the console toward the platform centre (the side players arrive from): 4 m, or further until the 3 x 3 m pad lies outside the area rect with a 0.5 m margin"
+  },
+  {
+   "destination": "poi_lineup_south",
+   "console": null,
+   "pad": [
+    90.0,
+    -202.0
+   ],
+   "arrival": [
+    90.0,
+    -210.0
+   ],
+   "yaw_deg": -0.0,
+   "rule": "hub_walls.pad_overrides (moved for the walls)"
+  },
+  {
+   "destination": "thank_you_corner",
+   "console": null,
+   "pad": [
+    92.0,
+    190.0
+   ],
+   "arrival": [
+    92.0,
+    193.0
+   ],
+   "yaw_deg": -180.0,
+   "rule": "no console in layout.json: pad and arrival point given by Backend (via the lead)"
+  },
+  {
+   "destination": "race_start",
+   "console": null,
+   "pad": [
+    185.0,
+    -179.0
+   ],
+   "arrival": [
+    185.0,
+    -182.0
+   ],
+   "yaw_deg": -0.0,
+   "rule": "no console in layout.json: pad and arrival point given by Backend (via the lead)"
+  },
+  {
+   "destination": "biome N Icy Glacier",
+   "console": [
+    0.0,
+    372.0
+   ],
+   "pad": [
+    0.0,
+    362.0
+   ],
+   "yaw_deg": 180.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome NE Tundra",
+   "console": [
+    263.044,
+    263.044
+   ],
+   "pad": [
+    255.973,
+    255.973
+   ],
+   "yaw_deg": 135.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome E Basic Forest (Deciduous Forest)",
+   "console": [
+    372.0,
+    0.0
+   ],
+   "pad": [
+    362.0,
+    0.0
+   ],
+   "yaw_deg": 90.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome SE Basic Swamp",
+   "console": [
+    263.044,
+    -263.044
+   ],
+   "pad": [
+    255.973,
+    -255.973
+   ],
+   "yaw_deg": 45.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome S Volcanic Jungle",
+   "console": [
+    0.0,
+    -372.0
+   ],
+   "pad": [
+    0.0,
+    -362.0
+   ],
+   "yaw_deg": 0.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome SW Magma Desert",
+   "console": [
+    -263.044,
+    -263.044
+   ],
+   "pad": [
+    -255.973,
+    -255.973
+   ],
+   "yaw_deg": -45.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome W Desert Dunes",
+   "console": [
+    -372.0,
+    0.0
+   ],
+   "pad": [
+    -362.0,
+    0.0
+   ],
+   "yaw_deg": -90.0,
+   "rule": "the biome's teleport_target"
+  },
+  {
+   "destination": "biome NW City (Metropolis)",
+   "console": [
+    -263.044,
+    263.044
+   ],
+   "pad": [
+    -255.973,
+    255.973
+   ],
+   "yaw_deg": -135.0,
+   "rule": "the biome's teleport_target"
+  }
+ ]
+}

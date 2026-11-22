@@ -1,0 +1,5862 @@
+{
+ "axes": "x = east, y = north (the Helldiver's facing on arrival), metres from the platform centre; flat ground",
+ "outer_octagon": {
+  "across_flats": 2000.0,
+  "side": 828.427,
+  "corners": [
+   [
+    1000.0,
+    414.214
+   ],
+   [
+    414.214,
+    1000.0
+   ],
+   [
+    -414.214,
+    1000.0
+   ],
+   [
+    -1000.0,
+    414.214
+   ],
+   [
+    -1000.0,
+    -414.214
+   ],
+   [
+    -414.214,
+    -1000.0
+   ],
+   [
+    414.214,
+    -1000.0
+   ],
+   [
+    1000.0,
+    -414.214
+   ]
+  ]
+ },
+ "hub_octagon": {
+  "across_flats": 600.0,
+  "side": 248.528,
+  "corners": [
+   [
+    300.0,
+    124.264
+   ],
+   [
+    124.264,
+    300.0
+   ],
+   [
+    -124.264,
+    300.0
+   ],
+   [
+    -300.0,
+    124.264
+   ],
+   [
+    -300.0,
+    -124.264
+   ],
+   [
+    -124.264,
+    -300.0
+   ],
+   [
+    124.264,
+    -300.0
+   ],
+   [
+    300.0,
+    -124.264
+   ]
+  ],
+  "usable_interior_apothem": 288.0
+ },
+ "platform": [
+  -59.778,
+  59.778,
+  -63.76,
+  63.76
+ ],
+ "lobby_deck": [
+  -21.919,
+  0.0,
+  -17.933,
+  0.0
+ ],
+ "walking_plaza": {
+  "rect": [
+   -60,
+   60,
+   -112,
+   -72
+  ],
+  "note": "free walking plaza between the lobby deck and the POI grid (no area)"
+ },
+ "teleporter": {
+  "console": [
+   12.0,
+   -8.0
+  ],
+  "note": "on the platform of today, right-behind the arrival point, outside the lobby deck"
+ },
+ "hub_areas": {
+  "gun_range": {
+   "rect": [
+    -50,
+    50,
+    72,
+    282
+   ],
+   "dir": "fire north (+y)",
+   "parts": {
+    "firing_line": "y = 74, x -50..50 (firing step 4 m deep)",
+    "short_lane": "x -50..-8; targets at 10 / 25 / 50 m (y 84 / 99 / 124); side berms",
+    "long_lane": "x -2..50; targets at 50 / 100 / 150 / 200 m (y 124 / 174 / 224 / 274)",
+    "backstop": "10 m earth berm at y 276..282 across the whole range",
+    "enemy_spawn": "console at (0, 76) spawns targets / enemies on the target rows"
+   },
+   "why": "200 m long lane = support-weapon / sniper distance; 50 m short lane = primaries and close work"
+  },
+  "field_range": {
+   "rect": [
+    70,
+    282,
+    -80,
+    80
+   ],
+   "dir": "drive / fire east (+x)",
+   "parts": {
+    "start_line": "x = 74, y -80..80",
+    "short_lane": "y 20..80; targets at 25 / 50 / 75 m (x 99 / 124 / 149)",
+    "long_lane": "y -80..12; targets at 100 / 150 / 200 m (x 174 / 224 / 274)",
+    "backstop": "berm at x 276..282",
+    "enemy_spawn": "console at (74, 0)"
+   },
+   "why": "160 m wide so mechs, FRVs and tanks can manoeuvre; 200 m long like the gun range"
+  },
+  "enemy_lineup": {
+   "rect": [
+    -282,
+    -70,
+    -112,
+    82
+   ],
+   "dir": "lines run west (-x) from x -74",
+   "parts": {
+    "terminids": "line at y = +60",
+    "automatons": "line at y = +5",
+    "illuminate": "line at y = -50",
+    "spare_line": "line at y = -100 (a 4th faction / bosses later)",
+    "slots": "small 6 m, medium 10 m, giant 25 m apart; about 20 types fit in 200 m",
+    "console": "at (-74, 78), north-east corner: AI off / AI on, spawn / clear per line"
+   },
+   "why": "55 m between lines so giants (Bile Titan, Factory Strider, Harvester) do not reach a neighbour line"
+  },
+  "friendly_lineup": {
+   "rect": [
+    60,
+    230,
+    92,
+    175
+   ],
+   "dir": "3 rows along x by size, facing south (toward the platform)",
+   "parts": {
+    "row_small": "y 96..104, centre y 100, x from 64 (first slot west edge), slots 5.5 m: Helldiver, 4 SEAF loadouts, civilian, 10 sentries, 3 crewed emplacements, shield relay, 4 mines, 5 drone backpacks = 29 (160 m)",
+    "row_medium": "y 110..126, centre y 118, x from 61 (first slot west edge), slots 12 m: 4 exosuits, 5 vehicles (3 FRV, Maelstrom, Bastion), 5 mission assets = 14 (168 m)",
+    "row_large": "y 132..172, centre y 152, x from 65 (first slot west edge), slots 40 m: Pelican, Eagle, 2 spare (Riggs' Apache, mods) = 4 (160 m)",
+    "console": "at (66, 94), the row ends nearest the platform"
+   },
+   "why": "every friendly kind in the Writer's list (writing/octagon-reference-lists.md s.3, about 45) in 3 rows; the free NE corner of the hub, between the gun range and the vehicle range"
+  },
+  "poi_spawn": {
+   "rect": [
+    80,
+    160,
+    -180,
+    -100
+   ],
+   "dir": "fenced square, console at its north gate",
+   "parts": {
+    "console": "at (120, -104)",
+    "spawn_point": "(120, -145)"
+   },
+   "why": "80 x 80 m holds the biggest constructs (outposts, enemy bases, Illuminate structures) on their own"
+  },
+  "poi_lineup": {
+   "rect": [
+    -200,
+    60,
+    -200,
+    -120
+   ],
+   "dir": "grid of 20 x 20 m plots on a 24 m pitch, 10 columns x 3 rows",
+   "parts": {
+    "plots": "columns from x -198 (24 m pitch), rows centred y -134 / -158 / -182 = 30 plots",
+    "console": "at (-70, -124), shared with poi_lineup_south"
+   },
+   "why": "minor POIs are small (caches, bunkers, wrecks, pods); 30 plots, with poi_lineup_south 60"
+  },
+  "poi_lineup_south": {
+   "rect": [
+    -120,
+    120,
+    -282,
+    -208
+   ],
+   "dir": "grid of 20 x 20 m plots on a 24 m pitch, 10 columns x 3 rows",
+   "parts": {
+    "plots": "columns from x -118 (24 m pitch), rows centred y -222 / -246 / -270 = 30 plots",
+    "aisle": "y -208..-200 between the two grids (8 m)"
+   },
+   "why": "with poi_lineup: 60 plots for about 60 minor POIs (writing/octagon-reference-lists.md s.4a); enemy bases and objectives use the POI spawn area"
+  },
+  "particle_room": {
+   "rect": [
+    -140,
+    -70,
+    100,
+    170
+   ],
+   "dir": "roofed room, 9 spawn pads in a 3 x 3 grid",
+   "parts": {
+    "pads": "3 x 3 pads of 6 x 6 m on a 20 m pitch centred at (-105, 135)",
+    "console": "at (-105, 104)"
+   },
+   "why": "Riggs 2026-11-18 (docs/OCTAGON-8-BIOMES-PLAN.md); position from that plan"
+  },
+  "audio_room": {
+   "rect": [
+    -270,
+    -200,
+    92,
+    130
+   ],
+   "dir": "roofed room; listening spot at the east end, pads running west",
+   "parts": {
+    "listen_spot": "(-205, 111)",
+    "speaker_pads": "at 5 / 15 / 30 / 55 m west of the listening spot",
+    "console": "at (-204, 96)"
+   },
+   "why": "Riggs 2026-11-18; far from the gun range so gunfire does not spoil tests"
+  },
+  "lookout_tower": {
+   "rect": [
+    -185,
+    -155,
+    120,
+    150
+   ],
+   "dir": "tower plot, 30 x 30 m, tower centred at (-170, 135)",
+   "parts": {
+    "console": "base console at (-170, 118) (lift to the top)"
+   },
+   "why": "between the audio room and the particle room, 15 m from both"
+  },
+  "thank_you_corner": {
+   "rect": [
+    62,
+    122,
+    187,
+    247
+   ],
+   "dir": "three mural walls in a U facing south (toward the platform)",
+   "parts": {
+    "walls": "community (west), HellForge (north), Arsenal (east); names from Riggs only"
+   },
+   "why": "free top-right corner of the hub, visible from the arrival point"
+  },
+  "race_start": {
+   "rect": [
+    170,
+    200,
+    -205,
+    -175
+   ],
+   "dir": "pit apron inside the hub ring at its SE flat",
+   "parts": {
+    "start_finish": "across the hub ring road at its SE flat midpoint (212.132, -212.132)",
+    "lap": "hub ring road, about 2.0 km (8 x 248.5 m)"
+   },
+   "why": "uses the wide hub ring road as the track; the outer ring road (about 6.5 km) is an endurance lap"
+  }
+ },
+ "roads": {
+  "width": 24.0,
+  "hub_ring_centreline": [
+   [
+    300.0,
+    124.264
+   ],
+   [
+    124.264,
+    300.0
+   ],
+   [
+    -124.264,
+    300.0
+   ],
+   [
+    -300.0,
+    124.264
+   ],
+   [
+    -300.0,
+    -124.264
+   ],
+   [
+    -124.264,
+    -300.0
+   ],
+   [
+    124.264,
+    -300.0
+   ],
+   [
+    300.0,
+    -124.264
+   ]
+  ],
+  "outer_ring_centreline": [
+   [
+    988.0,
+    409.243
+   ],
+   [
+    409.243,
+    988.0
+   ],
+   [
+    -409.243,
+    988.0
+   ],
+   [
+    -988.0,
+    409.243
+   ],
+   [
+    -988.0,
+    -409.243
+   ],
+   [
+    -409.243,
+    -988.0
+   ],
+   [
+    409.243,
+    -988.0
+   ],
+   [
+    988.0,
+    -409.243
+   ]
+  ],
+  "radials": [
+   [
+    [
+     300.0,
+     124.264
+    ],
+    [
+     988.0,
+     409.243
+    ]
+   ],
+   [
+    [
+     124.264,
+     300.0
+    ],
+    [
+     409.243,
+     988.0
+    ]
+   ],
+   [
+    [
+     -124.264,
+     300.0
+    ],
+    [
+     -409.243,
+     988.0
+    ]
+   ],
+   [
+    [
+     -300.0,
+     124.264
+    ],
+    [
+     -988.0,
+     409.243
+    ]
+   ],
+   [
+    [
+     -300.0,
+     -124.264
+    ],
+    [
+     -988.0,
+     -409.243
+    ]
+   ],
+   [
+    [
+     -124.264,
+     -300.0
+    ],
+    [
+     -409.243,
+     -988.0
+    ]
+   ],
+   [
+    [
+     124.264,
+     -300.0
+    ],
+    [
+     409.243,
+     -988.0
+    ]
+   ],
+   [
+    [
+     300.0,
+     -124.264
+    ],
+    [
+     988.0,
+     -409.243
+    ]
+   ]
+  ],
+  "walk_path_width": 6.0
+ },
+ "wall": {
+  "height": 30.0,
+  "thickness": 2.0,
+  "inner_face": [
+   [
+    998.0,
+    413.385
+   ],
+   [
+    413.385,
+    998.0
+   ],
+   [
+    -413.385,
+    998.0
+   ],
+   [
+    -998.0,
+    413.385
+   ],
+   [
+    -998.0,
+    -413.385
+   ],
+   [
+    -413.385,
+    -998.0
+   ],
+   [
+    413.385,
+    -998.0
+   ],
+   [
+    998.0,
+    -413.385
+   ]
+  ],
+  "outer_face": [
+   [
+    1000.0,
+    414.214
+   ],
+   [
+    414.214,
+    1000.0
+   ],
+   [
+    -414.214,
+    1000.0
+   ],
+   [
+    -1000.0,
+    414.214
+   ],
+   [
+    -1000.0,
+    -414.214
+   ],
+   [
+    -414.214,
+    -1000.0
+   ],
+   [
+    414.214,
+    -1000.0
+   ],
+   [
+    1000.0,
+    -414.214
+   ]
+  ]
+ },
+ "biomes": [
+  {
+   "compass": "N",
+   "name": "Icy Glacier",
+   "wiki": "https://helldivers.wiki.gg/wiki/Icy_Glaciers",
+   "centre_bearing_deg_from_east": 90,
+   "boundary": [
+    [
+     124.264,
+     300.0
+    ],
+    [
+     414.214,
+     1000.0
+    ],
+    [
+     -414.214,
+     1000.0
+    ],
+    [
+     -124.264,
+     300.0
+    ]
+   ],
+   "console": [
+    0.0,
+    372.0
+   ],
+   "teleport_target": [
+    0.0,
+    362.0
+   ],
+   "enemy_spawn_zone_centre": [
+    0.0,
+    700.0
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     0.0,
+     312.0
+    ],
+    [
+     0.0,
+     372.0
+    ],
+    [
+     0.0,
+     700.0
+    ]
+   ]
+  },
+  {
+   "compass": "NE",
+   "name": "Tundra",
+   "wiki": "https://helldivers.wiki.gg/wiki/Tundra",
+   "centre_bearing_deg_from_east": 45,
+   "boundary": [
+    [
+     300.0,
+     124.264
+    ],
+    [
+     1000.0,
+     414.214
+    ],
+    [
+     414.214,
+     1000.0
+    ],
+    [
+     124.264,
+     300.0
+    ]
+   ],
+   "console": [
+    263.044,
+    263.044
+   ],
+   "teleport_target": [
+    255.973,
+    255.973
+   ],
+   "enemy_spawn_zone_centre": [
+    494.975,
+    494.975
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     220.617,
+     220.617
+    ],
+    [
+     263.044,
+     263.044
+    ],
+    [
+     494.975,
+     494.975
+    ]
+   ]
+  },
+  {
+   "compass": "E",
+   "name": "Basic Forest (Deciduous Forest)",
+   "wiki": "https://helldivers.wiki.gg/wiki/Deciduous_Forest",
+   "centre_bearing_deg_from_east": 0,
+   "boundary": [
+    [
+     300.0,
+     -124.264
+    ],
+    [
+     1000.0,
+     -414.214
+    ],
+    [
+     1000.0,
+     414.214
+    ],
+    [
+     300.0,
+     124.264
+    ]
+   ],
+   "console": [
+    372.0,
+    0.0
+   ],
+   "teleport_target": [
+    362.0,
+    0.0
+   ],
+   "enemy_spawn_zone_centre": [
+    700.0,
+    0.0
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     312.0,
+     0.0
+    ],
+    [
+     372.0,
+     0.0
+    ],
+    [
+     700.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "compass": "SE",
+   "name": "Basic Swamp",
+   "wiki": "https://helldivers.wiki.gg/wiki/Basic_Swamp",
+   "centre_bearing_deg_from_east": -45,
+   "boundary": [
+    [
+     124.264,
+     -300.0
+    ],
+    [
+     414.214,
+     -1000.0
+    ],
+    [
+     1000.0,
+     -414.214
+    ],
+    [
+     300.0,
+     -124.264
+    ]
+   ],
+   "console": [
+    263.044,
+    -263.044
+   ],
+   "teleport_target": [
+    255.973,
+    -255.973
+   ],
+   "enemy_spawn_zone_centre": [
+    494.975,
+    -494.975
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     220.617,
+     -220.617
+    ],
+    [
+     263.044,
+     -263.044
+    ],
+    [
+     494.975,
+     -494.975
+    ]
+   ]
+  },
+  {
+   "compass": "S",
+   "name": "Volcanic Jungle",
+   "wiki": "https://helldivers.wiki.gg/wiki/Volcanic_Jungle",
+   "centre_bearing_deg_from_east": -90,
+   "boundary": [
+    [
+     -124.264,
+     -300.0
+    ],
+    [
+     -414.214,
+     -1000.0
+    ],
+    [
+     414.214,
+     -1000.0
+    ],
+    [
+     124.264,
+     -300.0
+    ]
+   ],
+   "console": [
+    0.0,
+    -372.0
+   ],
+   "teleport_target": [
+    0.0,
+    -362.0
+   ],
+   "enemy_spawn_zone_centre": [
+    0.0,
+    -700.0
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     0.0,
+     -312.0
+    ],
+    [
+     0.0,
+     -372.0
+    ],
+    [
+     0.0,
+     -700.0
+    ]
+   ]
+  },
+  {
+   "compass": "SW",
+   "name": "Magma Desert",
+   "wiki": "https://helldivers.wiki.gg/wiki/Magma_Desert",
+   "centre_bearing_deg_from_east": -135,
+   "boundary": [
+    [
+     -300.0,
+     -124.264
+    ],
+    [
+     -1000.0,
+     -414.214
+    ],
+    [
+     -414.214,
+     -1000.0
+    ],
+    [
+     -124.264,
+     -300.0
+    ]
+   ],
+   "console": [
+    -263.044,
+    -263.044
+   ],
+   "teleport_target": [
+    -255.973,
+    -255.973
+   ],
+   "enemy_spawn_zone_centre": [
+    -494.975,
+    -494.975
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     -220.617,
+     -220.617
+    ],
+    [
+     -263.044,
+     -263.044
+    ],
+    [
+     -494.975,
+     -494.975
+    ]
+   ]
+  },
+  {
+   "compass": "W",
+   "name": "Desert Dunes",
+   "wiki": "https://helldivers.wiki.gg/wiki/Desert_Dunes",
+   "centre_bearing_deg_from_east": 180,
+   "boundary": [
+    [
+     -300.0,
+     124.264
+    ],
+    [
+     -1000.0,
+     414.214
+    ],
+    [
+     -1000.0,
+     -414.214
+    ],
+    [
+     -300.0,
+     -124.264
+    ]
+   ],
+   "console": [
+    -372.0,
+    0.0
+   ],
+   "teleport_target": [
+    -362.0,
+    0.0
+   ],
+   "enemy_spawn_zone_centre": [
+    -700.0,
+    0.0
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     -312.0,
+     0.0
+    ],
+    [
+     -372.0,
+     0.0
+    ],
+    [
+     -700.0,
+     0.0
+    ]
+   ]
+  },
+  {
+   "compass": "NW",
+   "name": "City (Metropolis)",
+   "wiki": "https://helldivers.wiki.gg/wiki/Metropolis",
+   "centre_bearing_deg_from_east": 135,
+   "boundary": [
+    [
+     -124.264,
+     300.0
+    ],
+    [
+     -414.214,
+     1000.0
+    ],
+    [
+     -1000.0,
+     414.214
+    ],
+    [
+     -300.0,
+     124.264
+    ]
+   ],
+   "console": [
+    -263.044,
+    263.044
+   ],
+   "teleport_target": [
+    -255.973,
+    255.973
+   ],
+   "enemy_spawn_zone_centre": [
+    -494.975,
+    494.975
+   ],
+   "enemy_spawn_zone_radius": 120,
+   "walk_path": [
+    [
+     -220.617,
+     220.617
+    ],
+    [
+     -263.044,
+     263.044
+    ],
+    [
+     -494.975,
+     494.975
+    ]
+   ]
+  }
+ ],
+ "fit": [
+  {
+   "area": "gun_range",
+   "size_m": [
+    100,
+    210
+   ],
+   "rect": [
+    -50,
+    50,
+    72,
+    282
+   ],
+   "centre": [
+    0.0,
+    177.0
+   ],
+   "nearest": "platform",
+   "gap_to_nearest_m": 8.24,
+   "gap_to_ring_road_m": 6.0
+  },
+  {
+   "area": "field_range",
+   "size_m": [
+    212,
+    160
+   ],
+   "rect": [
+    70,
+    282,
+    -80,
+    80
+   ],
+   "centre": [
+    176.0,
+    0.0
+   ],
+   "nearest": "platform",
+   "gap_to_nearest_m": 10.22,
+   "gap_to_ring_road_m": 6.0
+  },
+  {
+   "area": "enemy_lineup",
+   "size_m": [
+    212,
+    194
+   ],
+   "rect": [
+    -282,
+    -70,
+    -112,
+    82
+   ],
+   "centre": [
+    -176.0,
+    -15.0
+   ],
+   "nearest": "poi_lineup",
+   "gap_to_nearest_m": 8.0,
+   "gap_to_ring_road_m": 6.0
+  },
+  {
+   "area": "friendly_lineup",
+   "size_m": [
+    170,
+    83
+   ],
+   "rect": [
+    60,
+    230,
+    92,
+    175
+   ],
+   "centre": [
+    145.0,
+    133.5
+   ],
+   "nearest": "gun_range",
+   "gap_to_nearest_m": 10.0,
+   "gap_to_ring_road_m": 1.62
+  },
+  {
+   "area": "poi_spawn",
+   "size_m": [
+    80,
+    80
+   ],
+   "rect": [
+    80,
+    160,
+    -180,
+    -100
+   ],
+   "centre": [
+    120.0,
+    -140.0
+   ],
+   "nearest": "race_start",
+   "gap_to_nearest_m": 10.0,
+   "gap_to_ring_road_m": 47.58
+  },
+  {
+   "area": "poi_lineup",
+   "size_m": [
+    260,
+    80
+   ],
+   "rect": [
+    -200,
+    60,
+    -200,
+    -120
+   ],
+   "centre": [
+    -70.0,
+    -160.0
+   ],
+   "nearest": "enemy_lineup",
+   "gap_to_nearest_m": 8.0,
+   "gap_to_ring_road_m": 5.16
+  },
+  {
+   "area": "poi_lineup_south",
+   "size_m": [
+    240,
+    74
+   ],
+   "rect": [
+    -120,
+    120,
+    -282,
+    -208
+   ],
+   "centre": [
+    0.0,
+    -245.0
+   ],
+   "nearest": "poi_lineup",
+   "gap_to_nearest_m": 8.0,
+   "gap_to_ring_road_m": 3.74
+  },
+  {
+   "area": "particle_room",
+   "size_m": [
+    70,
+    70
+   ],
+   "rect": [
+    -140,
+    -70,
+    100,
+    170
+   ],
+   "centre": [
+    -105.0,
+    135.0
+   ],
+   "nearest": "lookout_tower",
+   "gap_to_nearest_m": 15.0,
+   "gap_to_ring_road_m": 68.8
+  },
+  {
+   "area": "audio_room",
+   "size_m": [
+    70,
+    38
+   ],
+   "rect": [
+    -270,
+    -200,
+    92,
+    130
+   ],
+   "centre": [
+    -235.0,
+    111.0
+   ],
+   "nearest": "enemy_lineup",
+   "gap_to_nearest_m": 10.0,
+   "gap_to_ring_road_m": 5.16
+  },
+  {
+   "area": "lookout_tower",
+   "size_m": [
+    30,
+    30
+   ],
+   "rect": [
+    -185,
+    -155,
+    120,
+    150
+   ],
+   "centre": [
+    -170.0,
+    135.0
+   ],
+   "nearest": "particle_room",
+   "gap_to_nearest_m": 15.0,
+   "gap_to_ring_road_m": 51.12
+  },
+  {
+   "area": "thank_you_corner",
+   "size_m": [
+    60,
+    60
+   ],
+   "rect": [
+    62,
+    122,
+    187,
+    247
+   ],
+   "centre": [
+    92.0,
+    217.0
+   ],
+   "nearest": "gun_range",
+   "gap_to_nearest_m": 12.0,
+   "gap_to_ring_road_m": 27.08
+  },
+  {
+   "area": "race_start",
+   "size_m": [
+    30,
+    30
+   ],
+   "rect": [
+    170,
+    200,
+    -205,
+    -175
+   ],
+   "centre": [
+    185.0,
+    -190.0
+   ],
+   "nearest": "poi_spawn",
+   "gap_to_nearest_m": 10.0,
+   "gap_to_ring_road_m": 1.62
+  }
+ ],
+ "min_walking_room_m": 8.0,
+ "checks": [
+  "all hub areas inside the hub interior, clear of the platform and of each other; all biome consoles and spawn zones inside their wedge, off the roads"
+ ],
+ "hub_walls": {
+  "z_reference": "z 0 = the 2 km ground top in the hub (= the walk surface outside the platform; hub markings sit +1.5 cm on it); every look origin and every box z is relative to it",
+  "note": "generated by make_hub_walls.py; walls = boxes (centre line a->b, thickness, z 0..height); collision boxes = the same boxes (Backend)",
+  "wall_thickness": 0.4,
+  "offset_outside_rect": 1.2,
+  "segments": [
+   {
+    "id": "gun_range_S0",
+    "area": "gun_range",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -51.4,
+     70.8
+    ],
+    "b": [
+     -4.0,
+     70.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 47.4
+   },
+   {
+    "id": "gun_range_S1",
+    "area": "gun_range",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     4.0,
+     70.8
+    ],
+    "b": [
+     51.4,
+     70.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 47.4
+   },
+   {
+    "id": "gun_range_N0",
+    "area": "gun_range",
+    "side": "N",
+    "kind": "backstop",
+    "a": [
+     -51.4,
+     283.2
+    ],
+    "b": [
+     51.4,
+     283.2
+    ],
+    "height": 6.0,
+    "thickness": 0.4,
+    "length": 102.8
+   },
+   {
+    "id": "gun_range_W0",
+    "area": "gun_range",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -51.2,
+     71.0
+    ],
+    "b": [
+     -51.2,
+     246.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 175.0
+   },
+   {
+    "id": "gun_range_W1",
+    "area": "gun_range",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -51.2,
+     254.0
+    ],
+    "b": [
+     -51.2,
+     283.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 29.0
+   },
+   {
+    "id": "gun_range_E0",
+    "area": "gun_range",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     51.2,
+     71.0
+    ],
+    "b": [
+     51.2,
+     283.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 212.0
+   },
+   {
+    "id": "field_range_S0",
+    "area": "field_range",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     68.6,
+     -81.2
+    ],
+    "b": [
+     246.0,
+     -81.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 177.4
+   },
+   {
+    "id": "field_range_S1",
+    "area": "field_range",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     254.0,
+     -81.2
+    ],
+    "b": [
+     283.4,
+     -81.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 29.4
+   },
+   {
+    "id": "field_range_N0",
+    "area": "field_range",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     68.6,
+     81.2
+    ],
+    "b": [
+     283.4,
+     81.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 214.8
+   },
+   {
+    "id": "field_range_W0",
+    "area": "field_range",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     68.8,
+     -81.0
+    ],
+    "b": [
+     68.8,
+     -7.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 74.0
+   },
+   {
+    "id": "field_range_W1",
+    "area": "field_range",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     68.8,
+     7.0
+    ],
+    "b": [
+     68.8,
+     81.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 74.0
+   },
+   {
+    "id": "field_range_E0",
+    "area": "field_range",
+    "side": "E",
+    "kind": "backstop",
+    "a": [
+     283.2,
+     -81.0
+    ],
+    "b": [
+     283.2,
+     81.0
+    ],
+    "height": 6.0,
+    "thickness": 0.4,
+    "length": 162.0
+   },
+   {
+    "id": "enemy_lineup_S0",
+    "area": "enemy_lineup",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -283.4,
+     -113.2
+    ],
+    "b": [
+     -68.6,
+     -113.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 214.8
+   },
+   {
+    "id": "enemy_lineup_N0",
+    "area": "enemy_lineup",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -283.4,
+     83.2
+    ],
+    "b": [
+     -68.6,
+     83.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 214.8
+   },
+   {
+    "id": "enemy_lineup_W0",
+    "area": "enemy_lineup",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -283.2,
+     -113.0
+    ],
+    "b": [
+     -283.2,
+     -19.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 94.0
+   },
+   {
+    "id": "enemy_lineup_W1",
+    "area": "enemy_lineup",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -283.2,
+     -11.0
+    ],
+    "b": [
+     -283.2,
+     83.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 94.0
+   },
+   {
+    "id": "enemy_lineup_E0",
+    "area": "enemy_lineup",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -68.8,
+     -113.0
+    ],
+    "b": [
+     -68.8,
+     67.471
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 180.471
+   },
+   {
+    "id": "enemy_lineup_E1",
+    "area": "enemy_lineup",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -68.8,
+     75.471
+    ],
+    "b": [
+     -68.8,
+     83.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 7.529
+   },
+   {
+    "id": "friendly_lineup_S0",
+    "area": "friendly_lineup",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     58.6,
+     90.8
+    ],
+    "b": [
+     60.1,
+     90.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 1.5
+   },
+   {
+    "id": "friendly_lineup_S1",
+    "area": "friendly_lineup",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     68.1,
+     90.8
+    ],
+    "b": [
+     231.4,
+     90.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 163.3
+   },
+   {
+    "id": "friendly_lineup_N0",
+    "area": "friendly_lineup",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     58.6,
+     176.2
+    ],
+    "b": [
+     231.4,
+     176.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 172.8
+   },
+   {
+    "id": "friendly_lineup_W0",
+    "area": "friendly_lineup",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     58.8,
+     91.0
+    ],
+    "b": [
+     58.8,
+     176.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 85.0
+   },
+   {
+    "id": "friendly_lineup_E0",
+    "area": "friendly_lineup",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     231.2,
+     91.0
+    ],
+    "b": [
+     231.2,
+     129.5
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 38.5
+   },
+   {
+    "id": "friendly_lineup_E1",
+    "area": "friendly_lineup",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     231.2,
+     137.5
+    ],
+    "b": [
+     231.2,
+     176.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 38.5
+   },
+   {
+    "id": "poi_spawn_S0",
+    "area": "poi_spawn",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     78.6,
+     -181.2
+    ],
+    "b": [
+     116.0,
+     -181.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 37.4
+   },
+   {
+    "id": "poi_spawn_S1",
+    "area": "poi_spawn",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     124.0,
+     -181.2
+    ],
+    "b": [
+     161.4,
+     -181.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 37.4
+   },
+   {
+    "id": "poi_spawn_N0",
+    "area": "poi_spawn",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     78.6,
+     -98.8
+    ],
+    "b": [
+     108.821,
+     -98.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 30.221
+   },
+   {
+    "id": "poi_spawn_N1",
+    "area": "poi_spawn",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     116.821,
+     -98.8
+    ],
+    "b": [
+     161.4,
+     -98.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 44.579
+   },
+   {
+    "id": "poi_spawn_W0",
+    "area": "poi_spawn",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     78.8,
+     -181.0
+    ],
+    "b": [
+     78.8,
+     -99.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 82.0
+   },
+   {
+    "id": "poi_spawn_E0",
+    "area": "poi_spawn",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     161.2,
+     -181.0
+    ],
+    "b": [
+     161.2,
+     -99.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 82.0
+   },
+   {
+    "id": "poi_lineup_S0",
+    "area": "poi_lineup",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -201.4,
+     -201.2
+    ],
+    "b": [
+     -74.0,
+     -201.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 127.4
+   },
+   {
+    "id": "poi_lineup_S1",
+    "area": "poi_lineup",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -66.0,
+     -201.2
+    ],
+    "b": [
+     61.4,
+     -201.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 127.4
+   },
+   {
+    "id": "poi_lineup_N0",
+    "area": "poi_lineup",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -201.4,
+     -118.8
+    ],
+    "b": [
+     -70.559,
+     -118.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 130.841
+   },
+   {
+    "id": "poi_lineup_N1",
+    "area": "poi_lineup",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -62.559,
+     -118.8
+    ],
+    "b": [
+     61.4,
+     -118.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 123.959
+   },
+   {
+    "id": "poi_lineup_W0",
+    "area": "poi_lineup",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -201.2,
+     -201.0
+    ],
+    "b": [
+     -201.2,
+     -119.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 82.0
+   },
+   {
+    "id": "poi_lineup_E0",
+    "area": "poi_lineup",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     61.2,
+     -201.0
+    ],
+    "b": [
+     61.2,
+     -119.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 82.0
+   },
+   {
+    "id": "poi_lineup_south_S0",
+    "area": "poi_lineup_south",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -121.4,
+     -283.2
+    ],
+    "b": [
+     -4.0,
+     -283.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 117.4
+   },
+   {
+    "id": "poi_lineup_south_S1",
+    "area": "poi_lineup_south",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     4.0,
+     -283.2
+    ],
+    "b": [
+     121.4,
+     -283.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 117.4
+   },
+   {
+    "id": "poi_lineup_south_N0",
+    "area": "poi_lineup_south",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -121.4,
+     -206.8
+    ],
+    "b": [
+     86.0,
+     -206.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 207.4
+   },
+   {
+    "id": "poi_lineup_south_N1",
+    "area": "poi_lineup_south",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     94.0,
+     -206.8
+    ],
+    "b": [
+     121.4,
+     -206.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 27.4
+   },
+   {
+    "id": "poi_lineup_south_W0",
+    "area": "poi_lineup_south",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -121.2,
+     -283.0
+    ],
+    "b": [
+     -121.2,
+     -207.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 76.0
+   },
+   {
+    "id": "poi_lineup_south_E0",
+    "area": "poi_lineup_south",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     121.2,
+     -283.0
+    ],
+    "b": [
+     121.2,
+     -207.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 76.0
+   },
+   {
+    "id": "particle_room_S0",
+    "area": "particle_room",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -141.4,
+     98.8
+    ],
+    "b": [
+     -102.606,
+     98.8
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 38.794
+   },
+   {
+    "id": "particle_room_S1",
+    "area": "particle_room",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -94.606,
+     98.8
+    ],
+    "b": [
+     -68.6,
+     98.8
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 26.006
+   },
+   {
+    "id": "particle_room_N0",
+    "area": "particle_room",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -141.4,
+     171.2
+    ],
+    "b": [
+     -109.0,
+     171.2
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 32.4
+   },
+   {
+    "id": "particle_room_N1",
+    "area": "particle_room",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -101.0,
+     171.2
+    ],
+    "b": [
+     -68.6,
+     171.2
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 32.4
+   },
+   {
+    "id": "particle_room_W0",
+    "area": "particle_room",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -141.2,
+     99.0
+    ],
+    "b": [
+     -141.2,
+     171.0
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 72.0
+   },
+   {
+    "id": "particle_room_E0",
+    "area": "particle_room",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -68.8,
+     99.0
+    ],
+    "b": [
+     -68.8,
+     171.0
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 72.0
+   },
+   {
+    "id": "audio_room_S0",
+    "area": "audio_room",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -271.4,
+     90.8
+    ],
+    "b": [
+     -198.6,
+     90.8
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 72.8
+   },
+   {
+    "id": "audio_room_N0",
+    "area": "audio_room",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -271.4,
+     131.2
+    ],
+    "b": [
+     -198.6,
+     131.2
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 72.8
+   },
+   {
+    "id": "audio_room_W0",
+    "area": "audio_room",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -271.2,
+     91.0
+    ],
+    "b": [
+     -271.2,
+     107.0
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 16.0
+   },
+   {
+    "id": "audio_room_W1",
+    "area": "audio_room",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -271.2,
+     115.0
+    ],
+    "b": [
+     -271.2,
+     131.0
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 16.0
+   },
+   {
+    "id": "audio_room_E0",
+    "area": "audio_room",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -198.8,
+     91.0
+    ],
+    "b": [
+     -198.8,
+     92.5
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 1.5
+   },
+   {
+    "id": "audio_room_E1",
+    "area": "audio_room",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -198.8,
+     100.5
+    ],
+    "b": [
+     -198.8,
+     131.0
+    ],
+    "height": 5.0,
+    "thickness": 0.4,
+    "length": 30.5
+   },
+   {
+    "id": "lookout_tower_S0",
+    "area": "lookout_tower",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -186.4,
+     118.8
+    ],
+    "b": [
+     -170.714,
+     118.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 15.686
+   },
+   {
+    "id": "lookout_tower_S1",
+    "area": "lookout_tower",
+    "side": "S",
+    "kind": "wall",
+    "a": [
+     -162.714,
+     118.8
+    ],
+    "b": [
+     -153.6,
+     118.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 9.114
+   },
+   {
+    "id": "lookout_tower_N0",
+    "area": "lookout_tower",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     -186.4,
+     151.2
+    ],
+    "b": [
+     -153.6,
+     151.2
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 32.8
+   },
+   {
+    "id": "lookout_tower_W0",
+    "area": "lookout_tower",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -186.2,
+     119.0
+    ],
+    "b": [
+     -186.2,
+     131.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 12.0
+   },
+   {
+    "id": "lookout_tower_W1",
+    "area": "lookout_tower",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     -186.2,
+     139.0
+    ],
+    "b": [
+     -186.2,
+     151.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 12.0
+   },
+   {
+    "id": "lookout_tower_E0",
+    "area": "lookout_tower",
+    "side": "E",
+    "kind": "wall",
+    "a": [
+     -153.8,
+     119.0
+    ],
+    "b": [
+     -153.8,
+     151.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 32.0
+   },
+   {
+    "id": "race_start_N0",
+    "area": "race_start",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     168.6,
+     -173.8
+    ],
+    "b": [
+     181.0,
+     -173.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 12.4
+   },
+   {
+    "id": "race_start_N1",
+    "area": "race_start",
+    "side": "N",
+    "kind": "wall",
+    "a": [
+     189.0,
+     -173.8
+    ],
+    "b": [
+     201.4,
+     -173.8
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 12.4
+   },
+   {
+    "id": "race_start_W0",
+    "area": "race_start",
+    "side": "W",
+    "kind": "wall",
+    "a": [
+     168.8,
+     -206.0
+    ],
+    "b": [
+     168.8,
+     -174.0
+    ],
+    "height": 3.0,
+    "thickness": 0.4,
+    "length": 32.0
+   }
+  ],
+  "gates": [
+   {
+    "area": "gun_range",
+    "side": "S",
+    "kind": "main",
+    "from": -4.0,
+    "to": 4.0,
+    "line": 70.8,
+    "width": 8.0
+   },
+   {
+    "area": "gun_range",
+    "side": "W",
+    "kind": "second",
+    "from": 246.0,
+    "to": 254.0,
+    "line": -51.2,
+    "width": 8.0
+   },
+   {
+    "area": "field_range",
+    "side": "S",
+    "kind": "second",
+    "from": 246.0,
+    "to": 254.0,
+    "line": -81.2,
+    "width": 8.0
+   },
+   {
+    "area": "field_range",
+    "side": "W",
+    "kind": "main",
+    "from": -7.0,
+    "to": 7.0,
+    "line": 68.8,
+    "width": 14.0
+   },
+   {
+    "area": "enemy_lineup",
+    "side": "W",
+    "kind": "second",
+    "from": -19.0,
+    "to": -11.0,
+    "line": -283.2,
+    "width": 8.0
+   },
+   {
+    "area": "enemy_lineup",
+    "side": "E",
+    "kind": "main",
+    "from": 67.471,
+    "to": 75.471,
+    "line": -68.8,
+    "width": 8.0
+   },
+   {
+    "area": "friendly_lineup",
+    "side": "S",
+    "kind": "main",
+    "from": 60.1,
+    "to": 68.1,
+    "line": 90.8,
+    "width": 8.0
+   },
+   {
+    "area": "friendly_lineup",
+    "side": "E",
+    "kind": "second",
+    "from": 129.5,
+    "to": 137.5,
+    "line": 231.2,
+    "width": 8.0
+   },
+   {
+    "area": "poi_spawn",
+    "side": "S",
+    "kind": "second",
+    "from": 116.0,
+    "to": 124.0,
+    "line": -181.2,
+    "width": 8.0
+   },
+   {
+    "area": "poi_spawn",
+    "side": "N",
+    "kind": "main",
+    "from": 108.821,
+    "to": 116.821,
+    "line": -98.8,
+    "width": 8.0
+   },
+   {
+    "area": "poi_lineup",
+    "side": "S",
+    "kind": "second",
+    "from": -74.0,
+    "to": -66.0,
+    "line": -201.2,
+    "width": 8.0
+   },
+   {
+    "area": "poi_lineup",
+    "side": "N",
+    "kind": "main",
+    "from": -70.559,
+    "to": -62.559,
+    "line": -118.8,
+    "width": 8.0
+   },
+   {
+    "area": "poi_lineup_south",
+    "side": "S",
+    "kind": "second",
+    "from": -4.0,
+    "to": 4.0,
+    "line": -283.2,
+    "width": 8.0
+   },
+   {
+    "area": "poi_lineup_south",
+    "side": "N",
+    "kind": "main",
+    "from": 86.0,
+    "to": 94.0,
+    "line": -206.8,
+    "width": 8.0
+   },
+   {
+    "area": "particle_room",
+    "side": "S",
+    "kind": "main",
+    "from": -102.606,
+    "to": -94.606,
+    "line": 98.8,
+    "width": 8.0
+   },
+   {
+    "area": "particle_room",
+    "side": "N",
+    "kind": "second",
+    "from": -109.0,
+    "to": -101.0,
+    "line": 171.2,
+    "width": 8.0
+   },
+   {
+    "area": "audio_room",
+    "side": "W",
+    "kind": "second",
+    "from": 107.0,
+    "to": 115.0,
+    "line": -271.2,
+    "width": 8.0
+   },
+   {
+    "area": "audio_room",
+    "side": "E",
+    "kind": "main",
+    "from": 92.5,
+    "to": 100.5,
+    "line": -198.8,
+    "width": 8.0
+   },
+   {
+    "area": "lookout_tower",
+    "side": "S",
+    "kind": "main",
+    "from": -170.714,
+    "to": -162.714,
+    "line": 118.8,
+    "width": 8.0
+   },
+   {
+    "area": "lookout_tower",
+    "side": "W",
+    "kind": "second",
+    "from": 131.0,
+    "to": 139.0,
+    "line": -186.2,
+    "width": 8.0
+   },
+   {
+    "area": "race_start",
+    "side": "N",
+    "kind": "main",
+    "from": 181.0,
+    "to": 189.0,
+    "line": -173.8,
+    "width": 8.0
+   }
+  ],
+  "roofs": [
+   {
+    "area": "particle_room",
+    "rect": [
+     -141.4,
+     -68.6,
+     98.6,
+     171.4
+    ],
+    "z_bottom": 5.0,
+    "thickness": 0.3,
+    "skylight": {
+     "slats_along": "x",
+     "slat_ranges": [
+      [
+       -141.4,
+       -138.4
+      ],
+      [
+       -136.414,
+       -133.414
+      ],
+      [
+       -131.429,
+       -128.429
+      ],
+      [
+       -126.443,
+       -123.443
+      ],
+      [
+       -121.457,
+       -118.457
+      ],
+      [
+       -116.471,
+       -113.471
+      ],
+      [
+       -111.486,
+       -108.486
+      ],
+      [
+       -106.5,
+       -103.5
+      ],
+      [
+       -101.514,
+       -98.514
+      ],
+      [
+       -96.529,
+       -93.529
+      ],
+      [
+       -91.543,
+       -88.543
+      ],
+      [
+       -86.557,
+       -83.557
+      ],
+      [
+       -81.571,
+       -78.571
+      ],
+      [
+       -76.586,
+       -73.586
+      ],
+      [
+       -71.6,
+       -68.6
+      ]
+     ],
+     "solid_m": 3.0,
+     "open_m": 1.986,
+     "collision": "one solid box over the whole rect"
+    },
+    "interior": "pale: walls #B9B7B1, floor #A8A6A0 inside the room (own art)",
+    "light_strips": "hub_light paint strips 0.3 m on the slat undersides + a band on each inner wall at 4.2 m; emissive-ready mask kept (no emissive slot yet)"
+   },
+   {
+    "area": "audio_room",
+    "rect": [
+     -271.4,
+     -198.6,
+     90.6,
+     131.4
+    ],
+    "z_bottom": 5.0,
+    "thickness": 0.3,
+    "skylight": {
+     "slats_along": "x",
+     "slat_ranges": [
+      [
+       -271.4,
+       -268.4
+      ],
+      [
+       -266.414,
+       -263.414
+      ],
+      [
+       -261.429,
+       -258.429
+      ],
+      [
+       -256.443,
+       -253.443
+      ],
+      [
+       -251.457,
+       -248.457
+      ],
+      [
+       -246.471,
+       -243.471
+      ],
+      [
+       -241.486,
+       -238.486
+      ],
+      [
+       -236.5,
+       -233.5
+      ],
+      [
+       -231.514,
+       -228.514
+      ],
+      [
+       -226.529,
+       -223.529
+      ],
+      [
+       -221.543,
+       -218.543
+      ],
+      [
+       -216.557,
+       -213.557
+      ],
+      [
+       -211.571,
+       -208.571
+      ],
+      [
+       -206.586,
+       -203.586
+      ],
+      [
+       -201.6,
+       -198.6
+      ]
+     ],
+     "solid_m": 3.0,
+     "open_m": 1.986,
+     "collision": "one solid box over the whole rect"
+    },
+    "interior": "pale: walls #B9B7B1, floor #A8A6A0 inside the room (own art)",
+    "light_strips": "hub_light paint strips 0.3 m on the slat undersides + a band on each inner wall at 4.2 m; emissive-ready mask kept (no emissive slot yet)"
+   }
+  ],
+  "lookout_tower": {
+   "centre": [
+    -170.0,
+    135.0
+   ],
+   "core": {
+    "half": 6.0,
+    "frame_member_min_m": 0.3
+   },
+   "deck": {
+    "z": 30.0,
+    "half": 6.0,
+    "railing_h": 1.2,
+    "floor": "grating"
+   },
+   "ramp": {
+    "flights": [
+     {
+      "n": 1,
+      "from": [
+       -180.25,
+       123.25,
+       0.0
+      ],
+      "to": [
+       -159.75,
+       123.25,
+       6.0
+      ],
+      "width": 2.5,
+      "run": 20.5,
+      "slope_deg": 16.31
+     },
+     {
+      "n": 2,
+      "from": [
+       -158.25,
+       124.75,
+       6.0
+      ],
+      "to": [
+       -158.25,
+       145.25,
+       12.0
+      ],
+      "width": 2.5,
+      "run": 20.5,
+      "slope_deg": 16.31
+     },
+     {
+      "n": 3,
+      "from": [
+       -159.75,
+       146.75,
+       12.0
+      ],
+      "to": [
+       -180.25,
+       146.75,
+       18.0
+      ],
+      "width": 2.5,
+      "run": 20.5,
+      "slope_deg": 16.31
+     },
+     {
+      "n": 4,
+      "from": [
+       -181.75,
+       145.25,
+       18.0
+      ],
+      "to": [
+       -181.75,
+       124.75,
+       24.0
+      ],
+      "width": 2.5,
+      "run": 20.5,
+      "slope_deg": 16.31
+     },
+     {
+      "n": 5,
+      "from": [
+       -180.25,
+       123.25,
+       24.0
+      ],
+      "to": [
+       -159.75,
+       123.25,
+       30.0
+      ],
+      "width": 2.5,
+      "run": 20.5,
+      "slope_deg": 16.31
+     }
+    ],
+    "landings": [
+     {
+      "corner": "SW",
+      "centre": [
+       -181.75,
+       123.25
+      ],
+      "z": 0.0,
+      "size": 3.0
+     },
+     {
+      "corner": "SE",
+      "centre": [
+       -158.25,
+       123.25
+      ],
+      "z": 6.0,
+      "size": 3.0
+     },
+     {
+      "corner": "NE",
+      "centre": [
+       -158.25,
+       146.75
+      ],
+      "z": 12.0,
+      "size": 3.0
+     },
+     {
+      "corner": "NW",
+      "centre": [
+       -181.75,
+       146.75
+      ],
+      "z": 18.0,
+      "size": 3.0
+     },
+     {
+      "corner": "SW",
+      "centre": [
+       -181.75,
+       123.25
+      ],
+      "z": 24.0,
+      "size": 3.0
+     },
+     {
+      "corner": "SE",
+      "centre": [
+       -158.25,
+       123.25
+      ],
+      "z": 30.0,
+      "size": 3.0
+     }
+    ],
+    "curb": "0.25 m hazard-striped",
+    "rail_h": 1.1
+   },
+   "bridge": {
+    "z": 30.0,
+    "width": 2.5,
+    "rail_h": 1.1,
+    "north": {
+     "x": [
+      -159.75,
+      -156.75
+     ],
+     "y": [
+      124.75,
+      131.5
+     ]
+    },
+    "west": {
+     "x": [
+      -164.5,
+      -159.75
+     ],
+     "y": [
+      129.0,
+      131.5
+     ]
+    },
+    "deck_opening": {
+     "side": "E",
+     "y": [
+      129.0,
+      131.5
+     ]
+    }
+   },
+   "lift_pads": {
+    "foot": [
+     -170.0,
+     135.0
+    ],
+    "deck": [
+     -170.0,
+     135.0
+    ],
+    "note": "foot pad on the ground INSIDE the core, under the deck (a lift shaft); the core's south face keeps a 4 m open bay at ground level (no bracing below 3 m); reached by walking under flight 1 (>= 3 m headroom)"
+   },
+   "sign": "LOOKOUT at the foot, beside the ramp start"
+  },
+  "test_flights": [
+   {
+    "slope_deg": 16.7,
+    "from": [
+     -190.0,
+     160.0,
+     0.0
+    ],
+    "to": [
+     -190.0,
+     180.5,
+     6.15
+    ],
+    "width": 2.5,
+    "top_landing": 3.0,
+    "label": "16.7 DEG"
+   },
+   {
+    "slope_deg": 18.0,
+    "from": [
+     -180.0,
+     160.0,
+     0.0
+    ],
+    "to": [
+     -180.0,
+     180.5,
+     6.661
+    ],
+    "width": 2.5,
+    "top_landing": 3.0,
+    "label": "18 DEG"
+   },
+   {
+    "slope_deg": 25.0,
+    "from": [
+     -170.0,
+     160.0,
+     0.0
+    ],
+    "to": [
+     -170.0,
+     180.5,
+     9.559
+    ],
+    "width": 2.5,
+    "top_landing": 3.0,
+    "label": "25 DEG"
+   }
+  ],
+  "community_wall": [
+   {
+    "n": 1,
+    "centre": [
+     88.554,
+     198.53
+    ],
+    "faces_toward": [
+     92.0,
+     190.0
+    ],
+    "yaw_deg": 292.0,
+    "size": [
+     3.0,
+     2.5,
+     0.3
+    ],
+    "plaque_material": "community_1",
+    "placeholder": "COMMUNITY 1",
+    "height_rule": "2.5 m (v1); grows with the name count (name-panel script), segment table follows"
+   },
+   {
+    "n": 2,
+    "centre": [
+     92.0,
+     199.2
+    ],
+    "faces_toward": [
+     92.0,
+     190.0
+    ],
+    "yaw_deg": 270.0,
+    "size": [
+     3.0,
+     2.5,
+     0.3
+    ],
+    "plaque_material": "community_2",
+    "placeholder": "COMMUNITY 2",
+    "height_rule": "2.5 m (v1); grows with the name count (name-panel script), segment table follows"
+   },
+   {
+    "n": 3,
+    "centre": [
+     95.446,
+     198.53
+    ],
+    "faces_toward": [
+     92.0,
+     190.0
+    ],
+    "yaw_deg": 248.0,
+    "size": [
+     3.0,
+     2.5,
+     0.3
+    ],
+    "plaque_material": "community_3",
+    "placeholder": "COMMUNITY 3",
+    "height_rule": "2.5 m (v1); grows with the name count (name-panel script), segment table follows"
+   }
+  ],
+  "pad_overrides": {
+   "poi_lineup_south": {
+    "pad": [
+     90.0,
+     -202.0
+    ],
+    "arrival": [
+     90.0,
+     -210.0
+    ],
+    "yaw_deg": 0.0
+   }
+  },
+  "boxes": [
+   {
+    "id": "gun_range_S0",
+    "area": "gun_range",
+    "kind": "wall",
+    "centre": [
+     -27.7,
+     70.8,
+     0.0
+    ],
+    "size": [
+     47.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "gun_range_S1",
+    "area": "gun_range",
+    "kind": "wall",
+    "centre": [
+     27.7,
+     70.8,
+     0.0
+    ],
+    "size": [
+     47.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "gun_range_N0",
+    "area": "gun_range",
+    "kind": "backstop",
+    "centre": [
+     0.0,
+     283.2,
+     0.0
+    ],
+    "size": [
+     102.8,
+     0.5,
+     6.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "gun_range_W0",
+    "area": "gun_range",
+    "kind": "wall",
+    "centre": [
+     -51.2,
+     158.5,
+     0.0
+    ],
+    "size": [
+     175.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "gun_range_W1",
+    "area": "gun_range",
+    "kind": "wall",
+    "centre": [
+     -51.2,
+     268.5,
+     0.0
+    ],
+    "size": [
+     29.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "gun_range_E0",
+    "area": "gun_range",
+    "kind": "wall",
+    "centre": [
+     51.2,
+     177.0,
+     0.0
+    ],
+    "size": [
+     212.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_S0",
+    "area": "field_range",
+    "kind": "wall",
+    "centre": [
+     157.3,
+     -81.2,
+     0.0
+    ],
+    "size": [
+     177.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_S1",
+    "area": "field_range",
+    "kind": "wall",
+    "centre": [
+     268.7,
+     -81.2,
+     0.0
+    ],
+    "size": [
+     29.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_N0",
+    "area": "field_range",
+    "kind": "wall",
+    "centre": [
+     176.0,
+     81.2,
+     0.0
+    ],
+    "size": [
+     214.8,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_W0",
+    "area": "field_range",
+    "kind": "wall",
+    "centre": [
+     68.8,
+     -44.0,
+     0.0
+    ],
+    "size": [
+     74.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_W1",
+    "area": "field_range",
+    "kind": "wall",
+    "centre": [
+     68.8,
+     44.0,
+     0.0
+    ],
+    "size": [
+     74.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "field_range_E0",
+    "area": "field_range",
+    "kind": "backstop",
+    "centre": [
+     283.2,
+     0.0,
+     0.0
+    ],
+    "size": [
+     162.0,
+     0.5,
+     6.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_S0",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -176.0,
+     -113.2,
+     0.0
+    ],
+    "size": [
+     214.8,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_N0",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -176.0,
+     83.2,
+     0.0
+    ],
+    "size": [
+     214.8,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_W0",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -283.2,
+     -66.0,
+     0.0
+    ],
+    "size": [
+     94.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_W1",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -283.2,
+     36.0,
+     0.0
+    ],
+    "size": [
+     94.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_E0",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -68.8,
+     -22.764,
+     0.0
+    ],
+    "size": [
+     180.471,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "enemy_lineup_E1",
+    "area": "enemy_lineup",
+    "kind": "wall",
+    "centre": [
+     -68.8,
+     79.236,
+     0.0
+    ],
+    "size": [
+     7.529,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_S0",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     59.35,
+     90.8,
+     0.0
+    ],
+    "size": [
+     1.5,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_S1",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     149.75,
+     90.8,
+     0.0
+    ],
+    "size": [
+     163.3,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_N0",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     145.0,
+     176.2,
+     0.0
+    ],
+    "size": [
+     172.8,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_W0",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     58.8,
+     133.5,
+     0.0
+    ],
+    "size": [
+     85.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_E0",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     231.2,
+     110.25,
+     0.0
+    ],
+    "size": [
+     38.5,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "friendly_lineup_E1",
+    "area": "friendly_lineup",
+    "kind": "wall",
+    "centre": [
+     231.2,
+     156.75,
+     0.0
+    ],
+    "size": [
+     38.5,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_S0",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     97.3,
+     -181.2,
+     0.0
+    ],
+    "size": [
+     37.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_S1",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     142.7,
+     -181.2,
+     0.0
+    ],
+    "size": [
+     37.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_N0",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     93.71,
+     -98.8,
+     0.0
+    ],
+    "size": [
+     30.221,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_N1",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     139.111,
+     -98.8,
+     0.0
+    ],
+    "size": [
+     44.579,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_W0",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     78.8,
+     -140.0,
+     0.0
+    ],
+    "size": [
+     82.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_spawn_E0",
+    "area": "poi_spawn",
+    "kind": "wall",
+    "centre": [
+     161.2,
+     -140.0,
+     0.0
+    ],
+    "size": [
+     82.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_S0",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     -137.7,
+     -201.2,
+     0.0
+    ],
+    "size": [
+     127.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_S1",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     -2.3,
+     -201.2,
+     0.0
+    ],
+    "size": [
+     127.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_N0",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     -135.98,
+     -118.8,
+     0.0
+    ],
+    "size": [
+     130.841,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_N1",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     -0.579,
+     -118.8,
+     0.0
+    ],
+    "size": [
+     123.959,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_W0",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     -201.2,
+     -160.0,
+     0.0
+    ],
+    "size": [
+     82.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_E0",
+    "area": "poi_lineup",
+    "kind": "wall",
+    "centre": [
+     61.2,
+     -160.0,
+     0.0
+    ],
+    "size": [
+     82.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_S0",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     -62.7,
+     -283.2,
+     0.0
+    ],
+    "size": [
+     117.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_S1",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     62.7,
+     -283.2,
+     0.0
+    ],
+    "size": [
+     117.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_N0",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     -17.7,
+     -206.8,
+     0.0
+    ],
+    "size": [
+     207.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_N1",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     107.7,
+     -206.8,
+     0.0
+    ],
+    "size": [
+     27.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_W0",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     -121.2,
+     -245.0,
+     0.0
+    ],
+    "size": [
+     76.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "poi_lineup_south_E0",
+    "area": "poi_lineup_south",
+    "kind": "wall",
+    "centre": [
+     121.2,
+     -245.0,
+     0.0
+    ],
+    "size": [
+     76.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_S0",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -122.003,
+     98.8,
+     0.0
+    ],
+    "size": [
+     38.794,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_S1",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -81.603,
+     98.8,
+     0.0
+    ],
+    "size": [
+     26.006,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_N0",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -125.2,
+     171.2,
+     0.0
+    ],
+    "size": [
+     32.4,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_N1",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -84.8,
+     171.2,
+     0.0
+    ],
+    "size": [
+     32.4,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_W0",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -141.2,
+     135.0,
+     0.0
+    ],
+    "size": [
+     72.0,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_E0",
+    "area": "particle_room",
+    "kind": "wall",
+    "centre": [
+     -68.8,
+     135.0,
+     0.0
+    ],
+    "size": [
+     72.0,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_S0",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -235.0,
+     90.8,
+     0.0
+    ],
+    "size": [
+     72.8,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_N0",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -235.0,
+     131.2,
+     0.0
+    ],
+    "size": [
+     72.8,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_W0",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -271.2,
+     99.0,
+     0.0
+    ],
+    "size": [
+     16.0,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_W1",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -271.2,
+     123.0,
+     0.0
+    ],
+    "size": [
+     16.0,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_E0",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -198.8,
+     91.75,
+     0.0
+    ],
+    "size": [
+     1.5,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_E1",
+    "area": "audio_room",
+    "kind": "wall",
+    "centre": [
+     -198.8,
+     115.75,
+     0.0
+    ],
+    "size": [
+     30.5,
+     0.5,
+     5.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_S0",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -178.557,
+     118.8,
+     0.0
+    ],
+    "size": [
+     15.686,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_S1",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -158.157,
+     118.8,
+     0.0
+    ],
+    "size": [
+     9.114,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_N0",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -170.0,
+     151.2,
+     0.0
+    ],
+    "size": [
+     32.8,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_W0",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -186.2,
+     125.0,
+     0.0
+    ],
+    "size": [
+     12.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_W1",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -186.2,
+     145.0,
+     0.0
+    ],
+    "size": [
+     12.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "lookout_tower_E0",
+    "area": "lookout_tower",
+    "kind": "wall",
+    "centre": [
+     -153.8,
+     135.0,
+     0.0
+    ],
+    "size": [
+     32.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "race_start_N0",
+    "area": "race_start",
+    "kind": "wall",
+    "centre": [
+     174.8,
+     -173.8,
+     0.0
+    ],
+    "size": [
+     12.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "race_start_N1",
+    "area": "race_start",
+    "kind": "wall",
+    "centre": [
+     195.2,
+     -173.8,
+     0.0
+    ],
+    "size": [
+     12.4,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "race_start_W0",
+    "area": "race_start",
+    "kind": "wall",
+    "centre": [
+     168.8,
+     -190.0,
+     0.0
+    ],
+    "size": [
+     32.0,
+     0.5,
+     3.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "particle_room_roof",
+    "area": "particle_room",
+    "kind": "roof",
+    "centre": [
+     -105.0,
+     135.0,
+     5.0
+    ],
+    "size": [
+     72.8,
+     72.8,
+     0.3
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "audio_room_roof",
+    "area": "audio_room",
+    "kind": "roof",
+    "centre": [
+     -235.0,
+     111.0,
+     5.0
+    ],
+    "size": [
+     72.8,
+     40.8,
+     0.3
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_flight1",
+    "area": "lookout_tower",
+    "kind": "flight",
+    "centre": [
+     -170.0,
+     123.25,
+     3.0
+    ],
+    "size": [
+     21.36,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -180.25,
+     123.25,
+     0.0
+    ],
+    "top_to": [
+     -159.75,
+     123.25,
+     6.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_flight2",
+    "area": "lookout_tower",
+    "kind": "flight",
+    "centre": [
+     -158.25,
+     135.0,
+     9.0
+    ],
+    "size": [
+     21.36,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -158.25,
+     124.75,
+     6.0
+    ],
+    "top_to": [
+     -158.25,
+     145.25,
+     12.0
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_flight3",
+    "area": "lookout_tower",
+    "kind": "flight",
+    "centre": [
+     -170.0,
+     146.75,
+     15.0
+    ],
+    "size": [
+     21.36,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -159.75,
+     146.75,
+     12.0
+    ],
+    "top_to": [
+     -180.25,
+     146.75,
+     18.0
+    ],
+    "yaw_deg": 180.0,
+    "pitch_deg": 16.314,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_flight4",
+    "area": "lookout_tower",
+    "kind": "flight",
+    "centre": [
+     -181.75,
+     135.0,
+     21.0
+    ],
+    "size": [
+     21.36,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -181.75,
+     145.25,
+     18.0
+    ],
+    "top_to": [
+     -181.75,
+     124.75,
+     24.0
+    ],
+    "yaw_deg": -90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_flight5",
+    "area": "lookout_tower",
+    "kind": "flight",
+    "centre": [
+     -170.0,
+     123.25,
+     27.0
+    ],
+    "size": [
+     21.36,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -180.25,
+     123.25,
+     24.0
+    ],
+    "top_to": [
+     -159.75,
+     123.25,
+     30.0
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing0",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -181.75,
+     123.25,
+     0.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing1",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -158.25,
+     123.25,
+     6.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing2",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -158.25,
+     146.75,
+     12.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing3",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -181.75,
+     146.75,
+     18.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing4",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -181.75,
+     123.25,
+     24.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_landing5",
+    "area": "lookout_tower",
+    "kind": "landing",
+    "centre": [
+     -158.25,
+     123.25,
+     30.0
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_deck",
+    "area": "lookout_tower",
+    "kind": "deck",
+    "centre": [
+     -170.0,
+     135.0,
+     30.0
+    ],
+    "size": [
+     12.0,
+     12.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_bridge_north",
+    "area": "lookout_tower",
+    "kind": "deck",
+    "centre": [
+     -158.25,
+     128.125,
+     30.0
+    ],
+    "size": [
+     6.75,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_bridge_west",
+    "area": "lookout_tower",
+    "kind": "deck",
+    "centre": [
+     -162.125,
+     130.25,
+     30.0
+    ],
+    "size": [
+     4.75,
+     2.5,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "tower_railing_S",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     129.0,
+     30.0
+    ],
+    "size": [
+     12.0,
+     0.5,
+     1.2
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_railing_N",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     141.0,
+     30.0
+    ],
+    "size": [
+     12.0,
+     0.5,
+     1.2
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_railing_W",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -176.0,
+     135.0,
+     30.0
+    ],
+    "size": [
+     12.0,
+     0.5,
+     1.2
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_railing_E",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -164.0,
+     136.25,
+     30.0
+    ],
+    "size": [
+     9.5,
+     0.5,
+     1.2
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_bridge_railE",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -156.75,
+     128.125,
+     30.0
+    ],
+    "size": [
+     6.75,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_bridge_railW",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -159.75,
+     126.875,
+     30.0
+    ],
+    "size": [
+     4.25,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_bridge_railN",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -160.375,
+     131.5,
+     30.0
+    ],
+    "size": [
+     7.25,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_bridge_railS",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -161.875,
+     129.0,
+     30.0
+    ],
+    "size": [
+     4.25,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_flight_16.7",
+    "area": "test_flights",
+    "kind": "flight",
+    "centre": [
+     -190.0,
+     170.25,
+     3.075
+    ],
+    "size": [
+     21.403,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -190.0,
+     160.0,
+     0.0
+    ],
+    "top_to": [
+     -190.0,
+     180.5,
+     6.15
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.699,
+    "z_ref": "top"
+   },
+   {
+    "id": "test_landing_16.7",
+    "area": "test_flights",
+    "kind": "landing",
+    "centre": [
+     -190.0,
+     182.0,
+     6.15
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "test_flight_18",
+    "area": "test_flights",
+    "kind": "flight",
+    "centre": [
+     -180.0,
+     170.25,
+     3.33
+    ],
+    "size": [
+     21.555,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -180.0,
+     160.0,
+     0.0
+    ],
+    "top_to": [
+     -180.0,
+     180.5,
+     6.661
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 18.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "test_landing_18",
+    "area": "test_flights",
+    "kind": "landing",
+    "centre": [
+     -180.0,
+     182.0,
+     6.661
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "test_flight_25",
+    "area": "test_flights",
+    "kind": "flight",
+    "centre": [
+     -170.0,
+     170.25,
+     4.779
+    ],
+    "size": [
+     22.619,
+     2.5,
+     0.5
+    ],
+    "run": 20.5,
+    "top_from": [
+     -170.0,
+     160.0,
+     0.0
+    ],
+    "top_to": [
+     -170.0,
+     180.5,
+     9.559
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 24.999,
+    "z_ref": "top"
+   },
+   {
+    "id": "test_landing_25",
+    "area": "test_flights",
+    "kind": "landing",
+    "centre": [
+     -170.0,
+     182.0,
+     9.559
+    ],
+    "size": [
+     3.0,
+     3.0,
+     0.5
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "top"
+   },
+   {
+    "id": "community_1",
+    "area": "thank_you_corner",
+    "kind": "community",
+    "centre": [
+     88.554,
+     198.53,
+     0.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     2.5
+    ],
+    "yaw_deg": 202.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "community_2",
+    "area": "thank_you_corner",
+    "kind": "community",
+    "centre": [
+     92.0,
+     199.2,
+     0.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     2.5
+    ],
+    "yaw_deg": 180.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "community_3",
+    "area": "thank_you_corner",
+    "kind": "community",
+    "centre": [
+     95.446,
+     198.53,
+     0.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     2.5
+    ],
+    "yaw_deg": 158.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_flight1_railL",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     124.5,
+     3.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight1_railR",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     122.0,
+     3.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight2_railL",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -159.5,
+     135.0,
+     9.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight2_railR",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -157.0,
+     135.0,
+     9.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight3_railL",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     145.5,
+     15.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 180.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight3_railR",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     148.0,
+     15.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 180.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight4_railL",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -180.5,
+     135.0,
+     21.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": -90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight4_railR",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -183.0,
+     135.0,
+     21.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": -90.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight5_railL",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     124.5,
+     27.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_flight5_railR",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     122.0,
+     27.0
+    ],
+    "size": [
+     21.36,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 16.314,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "tower_landing1_railX",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -156.75,
+     123.25,
+     6.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing1_railY",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -158.25,
+     121.75,
+     6.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing2_railX",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -156.75,
+     146.75,
+     12.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing2_railY",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -158.25,
+     148.25,
+     12.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing3_railX",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -183.25,
+     146.75,
+     18.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing3_railY",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -181.75,
+     148.25,
+     18.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing4_railX",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -183.25,
+     123.25,
+     24.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing4_railY",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -181.75,
+     121.75,
+     24.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing5_railX",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -156.75,
+     123.25,
+     30.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "tower_landing5_railY",
+    "area": "lookout_tower",
+    "kind": "railing",
+    "centre": [
+     -158.25,
+     121.75,
+     30.0
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_flight_16.7_railL",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -191.25,
+     170.25,
+     3.075
+    ],
+    "size": [
+     21.403,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.699,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_flight_16.7_railR",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -188.75,
+     170.25,
+     3.075
+    ],
+    "size": [
+     21.403,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 16.699,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_landing_16.7_railN",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -190.0,
+     183.5,
+     6.15
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_16.7_railW",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -191.5,
+     182.0,
+     6.15
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_16.7_railE",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -188.5,
+     182.0,
+     6.15
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_flight_18_railL",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -181.25,
+     170.25,
+     3.33
+    ],
+    "size": [
+     21.555,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 18.0,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_flight_18_railR",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -178.75,
+     170.25,
+     3.33
+    ],
+    "size": [
+     21.555,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 18.0,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_landing_18_railN",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -180.0,
+     183.5,
+     6.661
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_18_railW",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -181.5,
+     182.0,
+     6.661
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_18_railE",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -178.5,
+     182.0,
+     6.661
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_flight_25_railL",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -171.25,
+     170.25,
+     4.779
+    ],
+    "size": [
+     22.619,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 24.999,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_flight_25_railR",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -168.75,
+     170.25,
+     4.779
+    ],
+    "size": [
+     22.619,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 24.999,
+    "z_ref": "bottom",
+    "note": "bottom face on the flight's top surface, along the flight's pitch"
+   },
+   {
+    "id": "test_landing_25_railN",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -170.0,
+     183.5,
+     9.559
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 0.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_25_railW",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -171.5,
+     182.0,
+     9.559
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   },
+   {
+    "id": "test_landing_25_railE",
+    "area": "test_flights",
+    "kind": "railing",
+    "centre": [
+     -168.5,
+     182.0,
+     9.559
+    ],
+    "size": [
+     3.0,
+     0.5,
+     1.1
+    ],
+    "yaw_deg": 90.0,
+    "pitch_deg": 0.0,
+    "z_ref": "bottom"
+   }
+  ],
+  "entrances": [
+   {
+    "area": "gun_range",
+    "side": "S",
+    "centre": [
+     0.0,
+     70.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "gun_range",
+    "side": "W",
+    "centre": [
+     -51.2,
+     250.0
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "field_range",
+    "side": "S",
+    "centre": [
+     250.0,
+     -81.2
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "field_range",
+    "side": "W",
+    "centre": [
+     68.8,
+     0.0
+    ],
+    "width": 14.0,
+    "kind": "vehicle"
+   },
+   {
+    "area": "enemy_lineup",
+    "side": "W",
+    "centre": [
+     -283.2,
+     -15.0
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "enemy_lineup",
+    "side": "E",
+    "centre": [
+     -68.8,
+     71.471
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "friendly_lineup",
+    "side": "S",
+    "centre": [
+     64.1,
+     90.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "friendly_lineup",
+    "side": "E",
+    "centre": [
+     231.2,
+     133.5
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "poi_spawn",
+    "side": "S",
+    "centre": [
+     120.0,
+     -181.2
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "poi_spawn",
+    "side": "N",
+    "centre": [
+     112.821,
+     -98.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "poi_lineup",
+    "side": "S",
+    "centre": [
+     -70.0,
+     -201.2
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "poi_lineup",
+    "side": "N",
+    "centre": [
+     -66.559,
+     -118.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "poi_lineup_south",
+    "side": "S",
+    "centre": [
+     0.0,
+     -283.2
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "poi_lineup_south",
+    "side": "N",
+    "centre": [
+     90.0,
+     -206.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "particle_room",
+    "side": "S",
+    "centre": [
+     -98.606,
+     98.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "particle_room",
+    "side": "N",
+    "centre": [
+     -105.0,
+     171.2
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "audio_room",
+    "side": "W",
+    "centre": [
+     -271.2,
+     111.0
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "audio_room",
+    "side": "E",
+    "centre": [
+     -198.8,
+     96.5
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "lookout_tower",
+    "side": "S",
+    "centre": [
+     -166.714,
+     118.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "lookout_tower",
+    "side": "W",
+    "centre": [
+     -186.2,
+     135.0
+    ],
+    "width": 8.0,
+    "kind": "road"
+   },
+   {
+    "area": "race_start",
+    "side": "N",
+    "centre": [
+     185.0,
+     -173.8
+    ],
+    "width": 8.0,
+    "kind": "main"
+   },
+   {
+    "area": "race_start",
+    "side": "E",
+    "centre": [
+     201.2,
+     -190.0
+    ],
+    "width": 32.4,
+    "kind": "track"
+   },
+   {
+    "area": "race_start",
+    "side": "S",
+    "centre": [
+     185.0,
+     -206.2
+    ],
+    "width": 32.4,
+    "kind": "track"
+   }
+  ],
+  "looks": [
+   {
+    "unit": "riggs/dev_section/hub/walls_gun_range",
+    "glb": "hub_walls_gun_range.glb",
+    "area": "gun_range",
+    "origin": [
+     0.0,
+     177.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_field_range",
+    "glb": "hub_walls_field_range.glb",
+    "area": "field_range",
+    "origin": [
+     176.0,
+     0.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_enemy_lineup",
+    "glb": "hub_walls_enemy_lineup.glb",
+    "area": "enemy_lineup",
+    "origin": [
+     -176.0,
+     -15.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_friendly_lineup",
+    "glb": "hub_walls_friendly_lineup.glb",
+    "area": "friendly_lineup",
+    "origin": [
+     145.0,
+     133.5,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_poi_spawn",
+    "glb": "hub_walls_poi_spawn.glb",
+    "area": "poi_spawn",
+    "origin": [
+     120.0,
+     -140.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_poi_lineup",
+    "glb": "hub_walls_poi_lineup.glb",
+    "area": "poi_lineup",
+    "origin": [
+     -70.0,
+     -160.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_poi_lineup_south",
+    "glb": "hub_walls_poi_lineup_south.glb",
+    "area": "poi_lineup_south",
+    "origin": [
+     0.0,
+     -245.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_particle_room",
+    "glb": "hub_walls_particle_room.glb",
+    "area": "particle_room",
+    "origin": [
+     -105.0,
+     135.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_audio_room",
+    "glb": "hub_walls_audio_room.glb",
+    "area": "audio_room",
+    "origin": [
+     -235.0,
+     111.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_lookout_tower",
+    "glb": "hub_walls_lookout_tower.glb",
+    "area": "lookout_tower",
+    "origin": [
+     -170.0,
+     135.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/walls_race_start",
+    "glb": "hub_walls_race_start.glb",
+    "area": "race_start",
+    "origin": [
+     185.0,
+     -190.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/roof_particle_room",
+    "glb": "hub_roof_particle_room.glb",
+    "area": "particle_room",
+    "origin": [
+     -105.0,
+     135.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/roof_audio_room",
+    "glb": "hub_roof_audio_room.glb",
+    "area": "audio_room",
+    "origin": [
+     -235.0,
+     111.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/tower",
+    "glb": "hub_tower.glb",
+    "area": "lookout_tower",
+    "origin": [
+     -170.0,
+     135.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/test_flights",
+    "glb": "hub_test_flights.glb",
+    "area": "test_flights",
+    "origin": [
+     -180.0,
+     160.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   },
+   {
+    "unit": "riggs/dev_section/hub/community_wall",
+    "glb": "hub_community_wall.glb",
+    "area": "thank_you_corner",
+    "origin": [
+     92.0,
+     190.0,
+     0.0
+    ],
+    "yaw_deg": 0.0
+   }
+  ],
+  "lifts": [
+   {
+    "name": "tower_up",
+    "pad": [
+     -170.0,
+     135.0,
+     0.0
+    ],
+    "yaw_deg": 0.0,
+    "to": "tower_deck",
+    "look": "3 x 3 m pad, material hub_pad_lift (LIFT UP)"
+   },
+   {
+    "name": "tower_down",
+    "pad": [
+     -170.0,
+     135.0,
+     30.0
+    ],
+    "yaw_deg": 180.0,
+    "to": "tower_foot",
+    "look": "3 x 3 m pad, material hub_pad_lift_down (LIFT DOWN)"
+   }
+  ],
+  "test_pieces": [
+   "test_flight_16.7",
+   "test_landing_16.7",
+   "test_flight_18",
+   "test_landing_18",
+   "test_flight_25",
+   "test_landing_25",
+   "test_flight_16.7_railL",
+   "test_flight_16.7_railR",
+   "test_landing_16.7_railN",
+   "test_landing_16.7_railW",
+   "test_landing_16.7_railE",
+   "test_flight_18_railL",
+   "test_flight_18_railR",
+   "test_landing_18_railN",
+   "test_landing_18_railW",
+   "test_landing_18_railE",
+   "test_flight_25_railL",
+   "test_flight_25_railR",
+   "test_landing_25_railN",
+   "test_landing_25_railW",
+   "test_landing_25_railE"
+  ],
+  "counts": {
+   "segments": 63,
+   "gates": 21,
+   "community_walls": 3,
+   "boxes": 131
+  },
+  "checks": [
+   "every return pad at least 1.5 m clear of every wall; every walkway between walled areas at least 5.2 m clear"
+  ]
+ }
+}

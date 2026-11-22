@@ -1,0 +1,267 @@
+{
+ "frame": "origin = corner point on the road centre lines; +x along the radial away from the corner; +y 90 deg counter-clockwise; z up, pad top z 0; overlays z +0.01",
+ "shapes": {
+  "hub": {
+   "glb": "road_junction_hub.glb",
+   "bytes": 3744,
+   "arms": [
+    {
+     "angle_deg": -112.5,
+     "cut_d_m": 8.0181,
+     "cut_right": [
+      -14.155,
+      -2.8156
+     ],
+     "cut_left": [
+      8.0181,
+      -12.0
+     ]
+    },
+    {
+     "angle_deg": 0.0,
+     "cut_d_m": 8.0181,
+     "cut_right": [
+      8.0181,
+      -12.0
+     ],
+     "cut_left": [
+      8.0181,
+      12.0
+     ]
+    },
+    {
+     "angle_deg": 112.5,
+     "cut_d_m": 8.0181,
+     "cut_right": [
+      8.0181,
+      12.0
+     ],
+     "cut_left": [
+      -14.155,
+      2.8156
+     ]
+    }
+   ],
+   "pad_outline": [
+    [
+     -12.9887,
+     -0.0,
+     "edge"
+    ],
+    [
+     -14.155,
+     -2.8156,
+     "cut"
+    ],
+    [
+     8.0181,
+     -12.0,
+     "cut"
+    ],
+    [
+     8.0181,
+     12.0,
+     "cut"
+    ],
+    [
+     -14.155,
+     2.8156,
+     "edge"
+    ]
+   ],
+   "triangles": {
+    "road_plain": 9,
+    "road_edge_strip": 4,
+    "road_stopband": 2
+   }
+  },
+  "outer": {
+   "glb": "road_junction_outer.glb",
+   "bytes": 3776,
+   "arms": [
+    {
+     "angle_deg": -67.5,
+     "cut_d_m": 17.9593,
+     "cut_right": [
+      -4.2138,
+      -21.1844
+     ],
+     "cut_left": [
+      17.9593,
+      -12.0
+     ]
+    },
+    {
+     "angle_deg": 0.0,
+     "cut_d_m": 17.9593,
+     "cut_right": [
+      17.9593,
+      -12.0
+     ],
+     "cut_left": [
+      17.9593,
+      12.0
+     ]
+    },
+    {
+     "angle_deg": 67.5,
+     "cut_d_m": 17.9593,
+     "cut_right": [
+      17.9593,
+      12.0
+     ],
+     "cut_left": [
+      -4.2138,
+      21.1844
+     ]
+    }
+   ],
+   "pad_outline": [
+    [
+     -12.9887,
+     0.0,
+     "edge"
+    ],
+    [
+     -4.2138,
+     -21.1844,
+     "cut"
+    ],
+    [
+     17.9593,
+     -12.0,
+     "cut"
+    ],
+    [
+     17.9593,
+     12.0,
+     "cut"
+    ],
+    [
+     -4.2138,
+     21.1844,
+     "edge"
+    ]
+   ],
+   "triangles": {
+    "road_plain": 9,
+    "road_edge_strip": 4,
+    "road_stopband": 2
+   }
+  }
+ },
+ "placements": [
+  {
+   "piece": "road_junction_hub",
+   "corner": 0,
+   "x": 300.0,
+   "y": 124.264,
+   "yaw_deg": 22.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 1,
+   "x": 124.264,
+   "y": 300.0,
+   "yaw_deg": 67.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 2,
+   "x": -124.264,
+   "y": 300.0,
+   "yaw_deg": 112.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 3,
+   "x": -300.0,
+   "y": 124.264,
+   "yaw_deg": 157.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 4,
+   "x": -300.0,
+   "y": -124.264,
+   "yaw_deg": -157.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 5,
+   "x": -124.264,
+   "y": -300.0,
+   "yaw_deg": -112.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 6,
+   "x": 124.264,
+   "y": -300.0,
+   "yaw_deg": -67.5
+  },
+  {
+   "piece": "road_junction_hub",
+   "corner": 7,
+   "x": 300.0,
+   "y": -124.264,
+   "yaw_deg": -22.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 0,
+   "x": 988.0,
+   "y": 409.243,
+   "yaw_deg": -157.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 1,
+   "x": 409.243,
+   "y": 988.0,
+   "yaw_deg": -112.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 2,
+   "x": -409.243,
+   "y": 988.0,
+   "yaw_deg": -67.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 3,
+   "x": -988.0,
+   "y": 409.243,
+   "yaw_deg": -22.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 4,
+   "x": -988.0,
+   "y": -409.243,
+   "yaw_deg": 22.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 5,
+   "x": -409.243,
+   "y": -988.0,
+   "yaw_deg": 67.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 6,
+   "x": 409.243,
+   "y": -988.0,
+   "yaw_deg": 112.5
+  },
+  {
+   "piece": "road_junction_outer",
+   "corner": 7,
+   "x": 988.0,
+   "y": -409.243,
+   "yaw_deg": 157.5
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+# licensed kit content ships only in the release zip
+**/kit/
+# built outputs
+*.dll
+*.exe
+*.pdb
+*.lib
+*.obj
+*.out
+*.err
+mod/dev-section/data/
+**/lab/
+outputs/
+__pycache__/
+# large / local
+*.blend
+*.blend1
+captures/
+.public-tree

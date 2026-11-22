@@ -1,0 +1,2664 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "package": "riggs/dev_section/platform",
+      "load": "request",
+      "resources": [
+        {
+          "texture": "textures/ds_section_base_1024x1280.png",
+          "name": "riggs/dev_section/floor/base_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/ds_section_mra_flat_64.png",
+          "name": "riggs/dev_section/floor/mra",
+          "format": "rgba8"
+        },
+        {
+          "texture": "textures/ds_section_normal_flat_64.png",
+          "name": "riggs/dev_section/floor/normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/ds_section_pads_v2_1024x1280.png",
+          "name": "riggs/dev_section/floor/pads_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_deck_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_deck_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_edge_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_edge_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_corner_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_corner_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_pad_armory_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_armory_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_pad_stratagems_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_stratagems_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_pad_wartable_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_wartable_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_pad_hellpod_albedo_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_hellpod_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_deck_mra_1024.png",
+          "name": "riggs/dev_section/floor/lobby_deck_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_deck_normal_1024.png",
+          "name": "riggs/dev_section/floor/lobby_deck_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/lobby_pad_mra_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_pad_normal_1024.png",
+          "name": "riggs/dev_section/floor/lobby_pad_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/lobby_edge_mra_1024.png",
+          "name": "riggs/dev_section/floor/lobby_edge_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_edge_normal_1024.png",
+          "name": "riggs/dev_section/floor/lobby_edge_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/lobby_corner_mra_1024.png",
+          "name": "riggs/dev_section/floor/lobby_corner_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/lobby_corner_normal_1024.png",
+          "name": "riggs/dev_section/floor/lobby_corner_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/ground_albedo_1024.png",
+          "name": "riggs/dev_section/floor/ground_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/ground_mra_1024.png",
+          "name": "riggs/dev_section/floor/ground_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/ground_normal_1024.png",
+          "name": "riggs/dev_section/floor/ground_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/wall_albedo_2048.png",
+          "name": "riggs/dev_section/floor/wall_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/wall_mra_2048.png",
+          "name": "riggs/dev_section/floor/wall_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/wall_normal_2048.png",
+          "name": "riggs/dev_section/floor/wall_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/road_albedo_2048.png",
+          "name": "riggs/dev_section/roads/road_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_mra_2048.png",
+          "name": "riggs/dev_section/roads/road_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_normal_2048.png",
+          "name": "riggs/dev_section/roads/road_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/road_plain_albedo_2048.png",
+          "name": "riggs/dev_section/roads/plain_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_plain_mra_2048.png",
+          "name": "riggs/dev_section/roads/plain_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_plain_normal_2048.png",
+          "name": "riggs/dev_section/roads/plain_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/road_edge_strip_albedo_2048x128.png",
+          "name": "riggs/dev_section/roads/edge_strip_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_edge_strip_mra_2048x128.png",
+          "name": "riggs/dev_section/roads/edge_strip_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_stopband_albedo_2048x64.png",
+          "name": "riggs/dev_section/roads/stopband_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_stopband_mra_2048x64.png",
+          "name": "riggs/dev_section/roads/stopband_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_chequer_albedo_1024x128.png",
+          "name": "riggs/dev_section/roads/chequer_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_chequer_mra_1024x128.png",
+          "name": "riggs/dev_section/roads/chequer_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_startfinish_albedo_1024x128.png",
+          "name": "riggs/dev_section/roads/startfinish_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_startfinish_mra_1024x128.png",
+          "name": "riggs/dev_section/roads/startfinish_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_kerb_albedo_128x512.png",
+          "name": "riggs/dev_section/roads/kerb_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/road_kerb_mra_128x512.png",
+          "name": "riggs/dev_section/roads/kerb_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_hazard_albedo_128x1024.png",
+          "name": "riggs/dev_section/hub/hub_hazard_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_hazard_mra_128x1024.png",
+          "name": "riggs/dev_section/hub/hub_hazard_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_hazard_normal_128x1024.png",
+          "name": "riggs/dev_section/hub/hub_hazard_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_labels_albedo_2048.png",
+          "name": "riggs/dev_section/hub/hub_labels_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_labels_mra_2048.png",
+          "name": "riggs/dev_section/hub/hub_labels_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_labels_normal_2048.png",
+          "name": "riggs/dev_section/hub/hub_labels_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_line_albedo_128x512.png",
+          "name": "riggs/dev_section/hub/hub_line_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_line_mra_128x512.png",
+          "name": "riggs/dev_section/hub/hub_line_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_line_normal_128x512.png",
+          "name": "riggs/dev_section/hub/hub_line_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_signs2_albedo_1024.png",
+          "name": "riggs/dev_section/hub/kit_signs2_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs2_mra_64.png",
+          "name": "riggs/dev_section/hub/kit_signs2_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs2_normal_64.png",
+          "name": "riggs/dev_section/hub/kit_signs2_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_slot_albedo_512.png",
+          "name": "riggs/dev_section/hub/hub_slot_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_slot_mra_512.png",
+          "name": "riggs/dev_section/hub/hub_slot_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_slot_normal_512.png",
+          "name": "riggs/dev_section/hub/hub_slot_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_plots_albedo_2048.png",
+          "name": "riggs/dev_section/hub/hub_plots_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_plots_mra_2048.png",
+          "name": "riggs/dev_section/hub/hub_plots_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_plots_normal_2048.png",
+          "name": "riggs/dev_section/hub/hub_plots_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_pad_teleport_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_teleport_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_teleport_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_teleport_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_teleport_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_teleport_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_steel_albedo_512.png",
+          "name": "riggs/dev_section/hub/hub_steel_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_steel_mra_512.png",
+          "name": "riggs/dev_section/hub/hub_steel_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_steel_normal_512.png",
+          "name": "riggs/dev_section/hub/hub_steel_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_board_albedo_1536x1024.png",
+          "name": "riggs/dev_section/hub/hub_board_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_board_mra_1536x1024.png",
+          "name": "riggs/dev_section/hub/hub_board_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_board_normal_1536x1024.png",
+          "name": "riggs/dev_section/hub/hub_board_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_pad_return_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_return_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_return_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_return_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_return_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_return_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_hesco_strip_albedo_1024.png",
+          "name": "riggs/dev_section/hub/kit_hesco_strip_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_hesco_strip_mra_1024.png",
+          "name": "riggs/dev_section/hub/kit_hesco_strip_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_hesco_strip_normal_1024.png",
+          "name": "riggs/dev_section/hub/kit_hesco_strip_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_sandbag_course_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_sandbag_course_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_sandbag_course_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_sandbag_course_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_sandbag_course_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_sandbag_course_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_concrete_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_concrete_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_concrete_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_concrete_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_concrete_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_concrete_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_gt_greeble_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_greeble_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_greeble_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_greeble_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_greeble_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_greeble_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_gt_trim_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_trim_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_trim_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_trim_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_trim_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_trim_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_gt_panel_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_panel_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_panel_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_panel_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_panel_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_panel_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_roof_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_roof_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_roof_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_roof_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_roof_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_roof_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_grating_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_grating_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_grating_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_grating_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_grating_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_grating_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_ramp_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_ramp_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_ramp_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_ramp_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_ramp_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_ramp_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_pad_lift_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_lift_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_lift_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/hub_pad_lift_down_albedo_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_down_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_lift_down_mra_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_down_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/hub_pad_lift_down_normal_1024.png",
+          "name": "riggs/dev_section/hub/hub_pad_lift_down_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_metal_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_metal_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_metal_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_metal_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_metal_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_metal_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_signs_albedo_1024.png",
+          "name": "riggs/dev_section/hub/kit_signs_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs_mra_1024.png",
+          "name": "riggs/dev_section/hub/kit_signs_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs_normal_1024.png",
+          "name": "riggs/dev_section/hub/kit_signs_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_gear_albedo_1024.png",
+          "name": "riggs/dev_section/hub/kit_gear_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gear_mra_1024.png",
+          "name": "riggs/dev_section/hub/kit_gear_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gear_normal_1024.png",
+          "name": "riggs/dev_section/hub/kit_gear_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_gt_module8_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_module8_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_module8_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_module8_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_gt_module8_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_gt_module8_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_corrugated_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_corrugated_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_corrugated_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_corrugated_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_corrugated_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_corrugated_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_camonet_basecolormetal_512.png",
+          "name": "riggs/dev_section/hub/kit_camonet_basecolormetal",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/kit/kit_camonet_normalxyaorough_512.png",
+          "name": "riggs/dev_section/hub/kit_camonet_normalxyaorough",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/kit/kit_camonet_opacity_512.png",
+          "name": "riggs/dev_section/hub/kit_camonet_opacity",
+          "format": "bc4"
+        },
+        {
+          "texture": "textures/kit/kit_kb_props_albedo_768.png",
+          "name": "riggs/dev_section/hub/kit_kb_props_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_props_mra_768.png",
+          "name": "riggs/dev_section/hub/kit_kb_props_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_props_normal_768.png",
+          "name": "riggs/dev_section/hub/kit_kb_props_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_plywood_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_plywood_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_plywood_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_plywood_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_plywood_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_plywood_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_hesco_albedo_1024.png",
+          "name": "riggs/dev_section/hub/kit_kb_hesco_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_hesco_mra_1024.png",
+          "name": "riggs/dev_section/hub/kit_kb_hesco_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_hesco_normal_1024.png",
+          "name": "riggs/dev_section/hub/kit_kb_hesco_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_ground_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_ground_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_ground_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_ground_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_ground_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_ground_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_hut_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_hut_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_hut_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_hut_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_hut_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_hut_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_container_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_container_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_container_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_container_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_container_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_container_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_kb_tent_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_tent_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_tent_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_tent_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_kb_tent_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_kb_tent_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_signs3_albedo_1024x512.png",
+          "name": "riggs/dev_section/hub/kit_signs3_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs3_mra_64.png",
+          "name": "riggs/dev_section/hub/kit_signs3_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_signs3_normal_64.png",
+          "name": "riggs/dev_section/hub/kit_signs3_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_wear_basecolormetal_512.png",
+          "name": "riggs/dev_section/hub/kit_wear_basecolormetal",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/kit/kit_wear_normalxyaorough_64.png",
+          "name": "riggs/dev_section/hub/kit_wear_normalxyaorough",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/kit/kit_wear_opacity_512.png",
+          "name": "riggs/dev_section/hub/kit_wear_opacity",
+          "format": "bc4"
+        },
+        {
+          "texture": "textures/kit/kit_paint_white_albedo_64.png",
+          "name": "riggs/dev_section/hub/kit_paint_white_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_paint_white_mra_64.png",
+          "name": "riggs/dev_section/hub/kit_paint_white_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_paint_white_normal_64.png",
+          "name": "riggs/dev_section/hub/kit_paint_white_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_paint_orange_albedo_256.png",
+          "name": "riggs/dev_section/hub/kit_paint_orange_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_paint_orange_mra_256.png",
+          "name": "riggs/dev_section/hub/kit_paint_orange_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_paint_orange_normal_256.png",
+          "name": "riggs/dev_section/hub/kit_paint_orange_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_fabric_white_albedo_256.png",
+          "name": "riggs/dev_section/hub/kit_fabric_white_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_fabric_white_mra_256.png",
+          "name": "riggs/dev_section/hub/kit_fabric_white_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_fabric_white_normal_256.png",
+          "name": "riggs/dev_section/hub/kit_fabric_white_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/kit/kit_galv_albedo_512.png",
+          "name": "riggs/dev_section/hub/kit_galv_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_galv_mra_512.png",
+          "name": "riggs/dev_section/hub/kit_galv_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/kit/kit_galv_normal_512.png",
+          "name": "riggs/dev_section/hub/kit_galv_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/sky/sky_black_bcm.png",
+          "name": "riggs/dev_section/sky/sky_black_bcm",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/sky/sky_flat_nar.png",
+          "name": "riggs/dev_section/sky/sky_flat_nar",
+          "format": "bc3"
+        },
+        {
+          "texture": "textures/sky/sky_proc_day.png",
+          "name": "riggs/dev_section/sky/sky_proc_day",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/sky/sky_proc_day_dim.png",
+          "name": "riggs/dev_section/sky/sky_proc_day_dim",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_mra.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/flat_normal.png",
+          "name": "riggs/dev_section/hub/thankyou/flat_normal",
+          "format": "bc5"
+        },
+        {
+          "texture": "textures/thankyou/mural_back_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_back_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_arrowhead_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_arrowhead_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_hellforge_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_hellforge_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_deckcrew_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_deckcrew_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_hd2community_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_hd2community_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_contentcreators_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_contentcreators_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/mural_arsenal_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/mural_arsenal_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/flag_turkey_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/flag_turkey_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/cloth_mra.png",
+          "name": "riggs/dev_section/hub/thankyou/cloth_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/gold_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/gold_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/gold_mra.png",
+          "name": "riggs/dev_section/hub/thankyou/gold_mra",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/rope_albedo.png",
+          "name": "riggs/dev_section/hub/thankyou/rope_albedo",
+          "format": "bc1"
+        },
+        {
+          "texture": "textures/thankyou/rope_mra.png",
+          "name": "riggs/dev_section/hub/thankyou/rope_mra",
+          "format": "bc1"
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x28089B004804AECE",
+            "0xB0DA5D7C83E44CC8",
+            "0xBEC68F337F4F33C2"
+          ]
+        },
+        {
+          "type": "texture",
+          "include": [
+            "0x12D4692531C1FD35",
+            "0x1A6D7457F44079F3",
+            "0x6C0796176C58263F",
+            "0x70999350FF957371",
+            "0x74FF2A41FE6AC7A5",
+            "0x8CCD57B1CA62EEEE",
+            "0x9667EF55DFA5E2A6",
+            "0xA899E7C300F9E139",
+            "0xB173F384B46E2FE0",
+            "0xCF1BB4922F2D58C9",
+            "0xDAA31964D6520DC6",
+            "0xE0DFF07D126C9E35",
+            "0xF37A4E756300AB32"
+          ]
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_section",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/base_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_section_pads",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/pads_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_deck",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_deck_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_deck_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_deck_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_edge",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_edge_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_edge_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_edge_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_corner",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_corner_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_corner_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_corner_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_pad_armory",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_pad_armory_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_pad_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_pad_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_pad_stratagems",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_pad_stratagems_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_pad_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_pad_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_pad_wartable",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_pad_wartable_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_pad_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_pad_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_lobby_pad_hellpod",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/lobby_pad_hellpod_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/lobby_pad_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/lobby_pad_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_ground",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/ground_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/ground_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/ground_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/floor/m_wall_panel",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/floor/wall_albedo",
+            "0x756F6FA6": "riggs/dev_section/floor/wall_mra",
+            "0xCAED6CD6": "riggs/dev_section/floor/wall_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/road_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/road_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/road_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_plain",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/plain_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/plain_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_edge_strip",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/edge_strip_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/edge_strip_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_stopband",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/stopband_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/stopband_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_chequer",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/chequer_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/chequer_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_startfinish",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/startfinish_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/startfinish_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/roads/m_road_kerb",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/roads/kerb_albedo",
+            "0x756F6FA6": "riggs/dev_section/roads/kerb_mra",
+            "0xCAED6CD6": "riggs/dev_section/roads/plain_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_hazard",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_hazard_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_hazard_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_hazard_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_labels",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_labels_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_labels_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_labels_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_line",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_line_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_line_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_line_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_signs2",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_signs2_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_signs2_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_signs2_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_slot",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_slot_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_slot_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_slot_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_plots",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_plots_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_plots_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_plots_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_pad_teleport",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_pad_teleport_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_pad_teleport_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_pad_teleport_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_steel",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_steel_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_steel_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_steel_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_board",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_board_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_board_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_board_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_pad_return",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_pad_return_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_pad_return_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_pad_return_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_hesco_strip",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_hesco_strip_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_hesco_strip_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_hesco_strip_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_sandbag_course",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_sandbag_course_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_sandbag_course_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_sandbag_course_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_concrete",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_concrete_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_concrete_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_concrete_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_gt_greeble",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_gt_greeble_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_gt_greeble_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_gt_greeble_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_gt_trim",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_gt_trim_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_gt_trim_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_gt_trim_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_gt_panel",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_gt_panel_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_gt_panel_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_gt_panel_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_roof",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_roof_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_roof_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_roof_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xA08DFE0DE0E05DB1",
+          "name": "riggs/dev_section/hub/m_hub_light",
+          "colours": {
+            "0xC985395A": [
+              1.0,
+              0.86,
+              0.66
+            ],
+            "0xAC652E43": [
+              0.95,
+              0.92,
+              0.85
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_grating",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_grating_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_grating_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_grating_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_ramp",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_ramp_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_ramp_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_ramp_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_pad_lift",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_pad_lift_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_pad_lift_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_pad_lift_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_hub_pad_lift_down",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/hub_pad_lift_down_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/hub_pad_lift_down_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/hub_pad_lift_down_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_metal",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_metal_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_metal_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_metal_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_signs",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_signs_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_signs_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_signs_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_gear",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_gear_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_gear_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_gear_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_gt_module8",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_gt_module8_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_gt_module8_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_gt_module8_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xA08DFE0DE0E05DB1",
+          "name": "riggs/dev_section/hub/m_hub_light_amber",
+          "colours": {
+            "0xC985395A": [
+              1.0,
+              0.55,
+              0.1
+            ],
+            "0xAC652E43": [
+              0.95,
+              0.62,
+              0.2
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_corrugated",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_corrugated_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_corrugated_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_corrugated_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x23AF75943ED7A675",
+          "name": "riggs/dev_section/hub/m_kit_camonet",
+          "textures": {
+            "0x848BA63B": "riggs/dev_section/hub/kit_camonet_basecolormetal",
+            "0x1D57DCF3": "riggs/dev_section/hub/kit_camonet_normalxyaorough",
+            "0xCBDE381B": "riggs/dev_section/hub/kit_camonet_opacity"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_props",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_props_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_props_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_props_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_plywood",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_plywood_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_plywood_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_plywood_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_hesco",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_hesco_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_hesco_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_hesco_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_ground",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_ground_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_ground_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_ground_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_hut",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_hut_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_hut_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_hut_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_container",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_container_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_container_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_container_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_kb_tent",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_kb_tent_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_kb_tent_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_kb_tent_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xA08DFE0DE0E05DB1",
+          "name": "riggs/dev_section/hub/m_hub_light_green",
+          "colours": {
+            "0xC985395A": [
+              0.2,
+              1.0,
+              0.3
+            ],
+            "0xAC652E43": [
+              0.25,
+              0.9,
+              0.35
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xA08DFE0DE0E05DB1",
+          "name": "riggs/dev_section/hub/m_hub_light_red_dim",
+          "colours": {
+            "0xC985395A": [
+              0.061,
+              0.005,
+              0.005
+            ],
+            "0xAC652E43": [
+              0.35,
+              0.05,
+              0.05
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_signs3",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_signs3_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_signs3_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_signs3_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x23AF75943ED7A675",
+          "name": "riggs/dev_section/hub/m_kit_wear",
+          "textures": {
+            "0x848BA63B": "riggs/dev_section/hub/kit_wear_basecolormetal",
+            "0x1D57DCF3": "riggs/dev_section/hub/kit_wear_normalxyaorough",
+            "0xCBDE381B": "riggs/dev_section/hub/kit_wear_opacity"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_paint_white",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_paint_white_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_paint_white_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_paint_white_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xA08DFE0DE0E05DB1",
+          "name": "riggs/dev_section/hub/m_hub_light_red",
+          "colours": {
+            "0xC985395A": [
+              1.0,
+              0.1,
+              0.05
+            ],
+            "0xAC652E43": [
+              0.95,
+              0.2,
+              0.15
+            ]
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_paint_orange",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_paint_orange_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_paint_orange_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_paint_orange_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_fabric_white",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_fabric_white_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_fabric_white_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_fabric_white_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/m_kit_galv",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/kit_galv_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/kit_galv_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/kit_galv_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x117521E8ED3EA188",
+          "name": "riggs/dev_section/sky/m_sky_byid_day",
+          "textures": {
+            "0x1D57DCF3": "riggs/dev_section/sky/sky_flat_nar",
+            "0xCA6F2CF1": "0xE0F3FBD53F36C064",
+            "0x848BA63B": "riggs/dev_section/sky/sky_black_bcm"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x117521E8ED3EA188",
+          "name": "riggs/dev_section/sky/m_sky_procedural_proc_day",
+          "textures": {
+            "0x1D57DCF3": "riggs/dev_section/sky/sky_flat_nar",
+            "0xCA6F2CF1": "riggs/dev_section/sky/sky_proc_day",
+            "0x848BA63B": "riggs/dev_section/sky/sky_black_bcm"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0x117521E8ED3EA188",
+          "name": "riggs/dev_section/sky/m_sky_procedural_proc_day_dim",
+          "textures": {
+            "0x1D57DCF3": "riggs/dev_section/sky/sky_flat_nar",
+            "0xCA6F2CF1": "riggs/dev_section/sky/sky_proc_day_dim",
+            "0x848BA63B": "riggs/dev_section/sky/sky_black_bcm"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_back",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_back_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_arrowhead",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_arrowhead_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_hellforge",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_hellforge_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_deckcrew",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_deckcrew_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_hd2community",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_hd2community_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_contentcreators",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_contentcreators_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_mural_arsenal",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/mural_arsenal_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/mural_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_flag_turkey",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/flag_turkey_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/cloth_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_pole_gold",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/gold_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/gold_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "copy": "0xCCCD68522D7E714E",
+          "name": "riggs/dev_section/hub/thankyou/m_flag_rope",
+          "textures": {
+            "0xAC652E43": "riggs/dev_section/hub/thankyou/rope_albedo",
+            "0x756F6FA6": "riggs/dev_section/hub/thankyou/rope_mra",
+            "0xCAED6CD6": "riggs/dev_section/hub/thankyou/flat_normal"
+          }
+        },
+        {
+          "type": "material",
+          "include": [
+            "0x23AF75943ED7A675"
+          ]
+        },
+        {
+          "type": "material",
+          "include": [
+            "0x05260C69520EC86B",
+            "0x2E63149768B34F30",
+            "0x3F7A68876519127E",
+            "0xB342B04D98DC7B61",
+            "0xEE12619149DE021B"
+          ]
+        },
+        {
+          "model": "models/floor_section.glb",
+          "name": "riggs/dev_section/floor/section",
+          "materials": {
+            "Floor": "riggs/dev_section/floor/m_section"
+          },
+          "physics": "0xBA3B19B108D09758"
+        },
+        {
+          "model": "models/floor_section.glb",
+          "name": "riggs/dev_section/floor/section_pads",
+          "materials": {
+            "Floor": "riggs/dev_section/floor/m_section_pads"
+          },
+          "physics": "0xBA3B19B108D09758"
+        },
+        {
+          "model": "models/lobby_deck.glb",
+          "name": "riggs/dev_section/floor/lobby_deck",
+          "materials": {
+            "lobby_deck": "riggs/dev_section/floor/m_lobby_deck",
+            "lobby_edge": "riggs/dev_section/floor/m_lobby_edge",
+            "lobby_corner": "riggs/dev_section/floor/m_lobby_corner",
+            "lobby_pad_armory": "riggs/dev_section/floor/m_lobby_pad_armory",
+            "lobby_pad_stratagems": "riggs/dev_section/floor/m_lobby_pad_stratagems",
+            "lobby_pad_wartable": "riggs/dev_section/floor/m_lobby_pad_wartable",
+            "lobby_pad_hellpod": "riggs/dev_section/floor/m_lobby_pad_hellpod"
+          }
+        },
+        {
+          "model": "models/floor_collider.glb",
+          "name": "riggs/dev_section/floor/collider",
+          "materials": {
+            "Hidden": "riggs/dev_section/floor/m_section"
+          },
+          "physics": "0xBA3B19B108D09758"
+        },
+        {
+          "model": "models/ground_250.glb",
+          "name": "riggs/dev_section/floor/ground_250",
+          "materials": {
+            "Ground": "riggs/dev_section/floor/m_ground"
+          }
+        },
+        {
+          "model": "models/ground_corner.glb",
+          "name": "riggs/dev_section/floor/ground_corner",
+          "materials": {
+            "Ground": "riggs/dev_section/floor/m_ground"
+          }
+        },
+        {
+          "model": "models/wall_panel.glb",
+          "name": "riggs/dev_section/floor/wall_panel",
+          "materials": {
+            "wall_panel": "riggs/dev_section/floor/m_wall_panel"
+          }
+        },
+        {
+          "model": "models/road_strip_hub.glb",
+          "name": "riggs/dev_section/roads/strip_hub",
+          "materials": {
+            "road": "riggs/dev_section/roads/m_road"
+          }
+        },
+        {
+          "model": "models/road_strip_outer.glb",
+          "name": "riggs/dev_section/roads/strip_outer",
+          "materials": {
+            "road": "riggs/dev_section/roads/m_road"
+          }
+        },
+        {
+          "model": "models/road_strip_radial.glb",
+          "name": "riggs/dev_section/roads/strip_radial",
+          "materials": {
+            "road": "riggs/dev_section/roads/m_road"
+          }
+        },
+        {
+          "model": "models/road_junction_hub.glb",
+          "name": "riggs/dev_section/roads/junction_hub",
+          "materials": {
+            "road_plain": "riggs/dev_section/roads/m_road_plain",
+            "road_edge_strip": "riggs/dev_section/roads/m_road_edge_strip",
+            "road_stopband": "riggs/dev_section/roads/m_road_stopband"
+          }
+        },
+        {
+          "model": "models/road_junction_outer.glb",
+          "name": "riggs/dev_section/roads/junction_outer",
+          "materials": {
+            "road_plain": "riggs/dev_section/roads/m_road_plain",
+            "road_edge_strip": "riggs/dev_section/roads/m_road_edge_strip",
+            "road_stopband": "riggs/dev_section/roads/m_road_stopband"
+          }
+        },
+        {
+          "model": "models/road_startfinish.glb",
+          "name": "riggs/dev_section/roads/startfinish",
+          "materials": {
+            "road_startfinish": "riggs/dev_section/roads/m_road_startfinish",
+            "road_chequer": "riggs/dev_section/roads/m_road_chequer"
+          }
+        },
+        {
+          "model": "models/road_kerb_hub.glb",
+          "name": "riggs/dev_section/roads/kerb_hub",
+          "materials": {
+            "road_kerb": "riggs/dev_section/roads/m_road_kerb"
+          }
+        },
+        {
+          "model": "models/hub_gun_range.glb",
+          "name": "riggs/dev_section/hub/gun_range",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2"
+          }
+        },
+        {
+          "model": "models/hub_field_range.glb",
+          "name": "riggs/dev_section/hub/field_range",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2"
+          }
+        },
+        {
+          "model": "models/hub_enemy_lineup.glb",
+          "name": "riggs/dev_section/hub/enemy_lineup",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "hub_slot": "riggs/dev_section/hub/m_hub_slot"
+          }
+        },
+        {
+          "model": "models/hub_friendly_lineup.glb",
+          "name": "riggs/dev_section/hub/friendly_lineup",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "hub_slot": "riggs/dev_section/hub/m_hub_slot"
+          }
+        },
+        {
+          "model": "models/hub_poi_spawn.glb",
+          "name": "riggs/dev_section/hub/poi_spawn",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line"
+          }
+        },
+        {
+          "model": "models/hub_poi_lineup.glb",
+          "name": "riggs/dev_section/hub/poi_lineup",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "hub_slot": "riggs/dev_section/hub/m_hub_slot",
+            "hub_plots": "riggs/dev_section/hub/m_hub_plots"
+          }
+        },
+        {
+          "model": "models/hub_poi_lineup_south.glb",
+          "name": "riggs/dev_section/hub/poi_lineup_south",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line",
+            "hub_slot": "riggs/dev_section/hub/m_hub_slot",
+            "hub_plots": "riggs/dev_section/hub/m_hub_plots"
+          }
+        },
+        {
+          "model": "models/hub_particle_room.glb",
+          "name": "riggs/dev_section/hub/particle_room",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line"
+          }
+        },
+        {
+          "model": "models/hub_audio_room.glb",
+          "name": "riggs/dev_section/hub/audio_room",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_slot": "riggs/dev_section/hub/m_hub_slot",
+            "hub_line": "riggs/dev_section/hub/m_hub_line"
+          }
+        },
+        {
+          "model": "models/hub_lookout_tower.glb",
+          "name": "riggs/dev_section/hub/lookout_tower",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels"
+          }
+        },
+        {
+          "model": "models/hub_race_start.glb",
+          "name": "riggs/dev_section/hub/race_start",
+          "materials": {
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_line": "riggs/dev_section/hub/m_hub_line"
+          }
+        },
+        {
+          "model": "models/hub_teleporter.glb",
+          "name": "riggs/dev_section/hub/teleporter",
+          "materials": {
+            "hub_pad_teleport": "riggs/dev_section/hub/m_hub_pad_teleport",
+            "hub_steel": "riggs/dev_section/hub/m_hub_steel",
+            "hub_board": "riggs/dev_section/hub/m_hub_board",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels"
+          }
+        },
+        {
+          "model": "models/hub_return_pad.glb",
+          "name": "riggs/dev_section/hub/return_pad",
+          "materials": {
+            "hub_pad_return": "riggs/dev_section/hub/m_hub_pad_return"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_gun_range.glb",
+          "name": "riggs/dev_section/hub/walls_gun_range",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_field_range.glb",
+          "name": "riggs/dev_section/hub/walls_field_range",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_enemy_lineup.glb",
+          "name": "riggs/dev_section/hub/walls_enemy_lineup",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_friendly_lineup.glb",
+          "name": "riggs/dev_section/hub/walls_friendly_lineup",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_poi_spawn.glb",
+          "name": "riggs/dev_section/hub/walls_poi_spawn",
+          "materials": {
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_poi_lineup.glb",
+          "name": "riggs/dev_section/hub/walls_poi_lineup",
+          "materials": {
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_panel": "riggs/dev_section/hub/m_kit_gt_panel"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_poi_lineup_south.glb",
+          "name": "riggs/dev_section/hub/walls_poi_lineup_south",
+          "materials": {
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_panel": "riggs/dev_section/hub/m_kit_gt_panel"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_particle_room.glb",
+          "name": "riggs/dev_section/hub/walls_particle_room",
+          "materials": {
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_panel": "riggs/dev_section/hub/m_kit_gt_panel"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_audio_room.glb",
+          "name": "riggs/dev_section/hub/walls_audio_room",
+          "materials": {
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_panel": "riggs/dev_section/hub/m_kit_gt_panel"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_lookout_tower.glb",
+          "name": "riggs/dev_section/hub/walls_lookout_tower",
+          "materials": {
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_panel": "riggs/dev_section/hub/m_kit_gt_panel"
+          }
+        },
+        {
+          "model": "models/kit/hub_walls_race_start.glb",
+          "name": "riggs/dev_section/hub/walls_race_start",
+          "materials": {
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete"
+          }
+        },
+        {
+          "model": "models/hub_roof_particle_room.glb",
+          "name": "riggs/dev_section/hub/roof_particle_room",
+          "materials": {
+            "hub_roof": "riggs/dev_section/hub/m_hub_roof",
+            "hub_light": "riggs/dev_section/hub/m_hub_light"
+          }
+        },
+        {
+          "model": "models/hub_roof_audio_room.glb",
+          "name": "riggs/dev_section/hub/roof_audio_room",
+          "materials": {
+            "hub_roof": "riggs/dev_section/hub/m_hub_roof",
+            "hub_light": "riggs/dev_section/hub/m_hub_light"
+          }
+        },
+        {
+          "model": "models/hub_tower.glb",
+          "name": "riggs/dev_section/hub/tower",
+          "materials": {
+            "hub_steel": "riggs/dev_section/hub/m_hub_steel",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels",
+            "hub_grating": "riggs/dev_section/hub/m_hub_grating",
+            "hub_ramp": "riggs/dev_section/hub/m_hub_ramp",
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_pad_lift": "riggs/dev_section/hub/m_hub_pad_lift",
+            "hub_pad_lift_down": "riggs/dev_section/hub/m_hub_pad_lift_down"
+          }
+        },
+        {
+          "model": "models/hub_test_flights.glb",
+          "name": "riggs/dev_section/hub/test_flights",
+          "materials": {
+            "hub_ramp": "riggs/dev_section/hub/m_hub_ramp",
+            "hub_steel": "riggs/dev_section/hub/m_hub_steel",
+            "hub_hazard": "riggs/dev_section/hub/m_hub_hazard",
+            "hub_grating": "riggs/dev_section/hub/m_hub_grating",
+            "hub_labels": "riggs/dev_section/hub/m_hub_labels"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_gun_range.glb",
+          "name": "riggs/dev_section/hub/gun_range_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_field_range.glb",
+          "name": "riggs/dev_section/hub/field_range_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_enemy_lineup.glb",
+          "name": "riggs/dev_section/hub/enemy_lineup_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_friendly_lineup.glb",
+          "name": "riggs/dev_section/hub/friendly_lineup_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_poi_spawn.glb",
+          "name": "riggs/dev_section/hub/poi_spawn_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_poi_lineup.glb",
+          "name": "riggs/dev_section/hub/poi_lineup_gates",
+          "materials": {
+            "kit_gt_module8": "riggs/dev_section/hub/m_kit_gt_module8",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_poi_lineup_south.glb",
+          "name": "riggs/dev_section/hub/poi_lineup_south_gates",
+          "materials": {
+            "kit_gt_module8": "riggs/dev_section/hub/m_kit_gt_module8",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_particle_room.glb",
+          "name": "riggs/dev_section/hub/particle_room_gates",
+          "materials": {
+            "kit_gt_module8": "riggs/dev_section/hub/m_kit_gt_module8",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_audio_room.glb",
+          "name": "riggs/dev_section/hub/audio_room_gates",
+          "materials": {
+            "kit_gt_module8": "riggs/dev_section/hub/m_kit_gt_module8",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_lookout_tower.glb",
+          "name": "riggs/dev_section/hub/lookout_tower_gates",
+          "materials": {
+            "kit_gt_module8": "riggs/dev_section/hub/m_kit_gt_module8",
+            "kit_gt_trim": "riggs/dev_section/hub/m_kit_gt_trim",
+            "kit_gt_greeble": "riggs/dev_section/hub/m_kit_gt_greeble"
+          }
+        },
+        {
+          "model": "models/kit/hub_gates_race_start.glb",
+          "name": "riggs/dev_section/hub/race_start_gates",
+          "materials": {
+            "kit_hesco_strip": "riggs/dev_section/hub/m_kit_hesco_strip",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs"
+          }
+        },
+        {
+          "model": "models/kit/hub_beacon_spin.glb",
+          "name": "riggs/dev_section/hub/beacon_spin",
+          "materials": {
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "hub_light_amber": "riggs/dev_section/hub/m_hub_light_amber"
+          }
+        },
+        {
+          "model": "models/kit/hub_radar_spin.glb",
+          "name": "riggs/dev_section/hub/radar_spin",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal"
+          }
+        },
+        {
+          "model": "models/kit/hub_tower_redress.glb",
+          "name": "riggs/dev_section/hub/lookout_tower_redress",
+          "materials": {
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_corrugated": "riggs/dev_section/hub/m_kit_corrugated",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_camonet": "riggs/dev_section/hub/m_kit_camonet",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_race_dressing.glb",
+          "name": "riggs/dev_section/hub/race_dressing",
+          "materials": {
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_range_gun_dressing.glb",
+          "name": "riggs/dev_section/hub/gun_range_dressing",
+          "materials": {
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_camonet": "riggs/dev_section/hub/m_kit_camonet",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_kb_hesco": "riggs/dev_section/hub/m_kit_kb_hesco",
+            "kit_kb_ground": "riggs/dev_section/hub/m_kit_kb_ground",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear"
+          }
+        },
+        {
+          "model": "models/kit/hub_range_vehicle_dressing.glb",
+          "name": "riggs/dev_section/hub/field_range_dressing",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light",
+            "kit_hut": "riggs/dev_section/hub/m_kit_hut",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood"
+          }
+        },
+        {
+          "model": "models/kit/hub_area_props.glb",
+          "name": "riggs/dev_section/hub/area_props",
+          "materials": {
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood"
+          }
+        },
+        {
+          "model": "models/kit/hub_camp_sw.glb",
+          "name": "riggs/dev_section/hub/camp_sw",
+          "materials": {
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_kb_tent": "riggs/dev_section/hub/m_kit_kb_tent",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "hub_light": "riggs/dev_section/hub/m_hub_light",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "hub_light_amber": "riggs/dev_section/hub/m_hub_light_amber",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood"
+          }
+        },
+        {
+          "model": "models/kit/hub_camp_se.glb",
+          "name": "riggs/dev_section/hub/camp_se",
+          "materials": {
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_kb_tent": "riggs/dev_section/hub/m_kit_kb_tent",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_camp_nw.glb",
+          "name": "riggs/dev_section/hub/camp_nw",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_kb_tent": "riggs/dev_section/hub/m_kit_kb_tent",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light"
+          }
+        },
+        {
+          "model": "models/kit/hub_camp_ne.glb",
+          "name": "riggs/dev_section/hub/camp_ne",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_tent": "riggs/dev_section/hub/m_kit_kb_tent",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course"
+          }
+        },
+        {
+          "model": "models/kit/hub_road_lights.glb",
+          "name": "riggs/dev_section/hub/road_lights",
+          "materials": {
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light"
+          }
+        },
+        {
+          "model": "models/kit/hub_range_clusters.glb",
+          "name": "riggs/dev_section/hub/range_clusters",
+          "materials": {
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container"
+          }
+        },
+        {
+          "model": "models/kit/hub_lineup_clusters.glb",
+          "name": "riggs/dev_section/hub/lineup_clusters",
+          "materials": {
+            "kit_kb_props": "riggs/dev_section/hub/m_kit_kb_props",
+            "hub_light": "riggs/dev_section/hub/m_hub_light",
+            "kit_sandbag_course": "riggs/dev_section/hub/m_kit_sandbag_course",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container"
+          }
+        },
+        {
+          "model": "models/kit/hub_lane_lamp_on.glb",
+          "name": "riggs/dev_section/hub/lane_lamp_on",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "hub_light_green": "riggs/dev_section/hub/m_hub_light_green"
+          }
+        },
+        {
+          "model": "models/kit/hub_lane_lamp_off.glb",
+          "name": "riggs/dev_section/hub/lane_lamp_off",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "hub_light_red_dim": "riggs/dev_section/hub/m_hub_light_red_dim"
+          }
+        },
+        {
+          "model": "models/kit/hub_veh_target_wall.glb",
+          "name": "riggs/dev_section/hub/veh_target_wall",
+          "materials": {
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal"
+          }
+        },
+        {
+          "model": "models/kit/hub_range_gun_lanes.glb",
+          "name": "riggs/dev_section/hub/gun_range_lanes",
+          "materials": {
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2",
+            "hub_light": "riggs/dev_section/hub/m_hub_light"
+          }
+        },
+        {
+          "model": "models/kit/hub_range_vehicle_lanes.glb",
+          "name": "riggs/dev_section/hub/field_range_lanes",
+          "materials": {
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2",
+            "kit_signs": "riggs/dev_section/hub/m_kit_signs"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_plaza.glb",
+          "name": "riggs/dev_section/hub/worldbuild_plaza",
+          "materials": {
+            "kit_signs3": "riggs/dev_section/hub/m_kit_signs3",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete",
+            "kit_kb_ground": "riggs/dev_section/hub/m_kit_kb_ground"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_gun_range.glb",
+          "name": "riggs/dev_section/hub/worldbuild_gun_range",
+          "materials": {
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_signs3": "riggs/dev_section/hub/m_kit_signs3",
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_field_range.glb",
+          "name": "riggs/dev_section/hub/worldbuild_field_range",
+          "materials": {
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_lineups.glb",
+          "name": "riggs/dev_section/hub/worldbuild_lineups",
+          "materials": {
+            "kit_signs3": "riggs/dev_section/hub/m_kit_signs3",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_paint_white": "riggs/dev_section/hub/m_kit_paint_white"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_poi.glb",
+          "name": "riggs/dev_section/hub/worldbuild_poi",
+          "materials": {
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_paint_white": "riggs/dev_section/hub/m_kit_paint_white",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_rooms.glb",
+          "name": "riggs/dev_section/hub/worldbuild_rooms",
+          "materials": {
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_signs3": "riggs/dev_section/hub/m_kit_signs3",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "hub_light_red": "riggs/dev_section/hub/m_hub_light_red"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_tower_corner_race.glb",
+          "name": "riggs/dev_section/hub/worldbuild_tower_corner_race",
+          "materials": {
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_gear": "riggs/dev_section/hub/m_kit_gear",
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "hub_light_red": "riggs/dev_section/hub/m_hub_light_red",
+            "hub_light_green": "riggs/dev_section/hub/m_hub_light_green",
+            "kit_paint_white": "riggs/dev_section/hub/m_kit_paint_white",
+            "kit_signs2": "riggs/dev_section/hub/m_kit_signs2"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_camps.glb",
+          "name": "riggs/dev_section/hub/worldbuild_camps",
+          "materials": {
+            "kit_kb_plywood": "riggs/dev_section/hub/m_kit_kb_plywood",
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear",
+            "kit_kb_metal": "riggs/dev_section/hub/m_kit_kb_metal",
+            "kit_kb_tent": "riggs/dev_section/hub/m_kit_kb_tent",
+            "kit_kb_container": "riggs/dev_section/hub/m_kit_kb_container"
+          }
+        },
+        {
+          "model": "models/kit/hub_worldbuild_roads.glb",
+          "name": "riggs/dev_section/hub/worldbuild_roads",
+          "materials": {
+            "kit_wear": "riggs/dev_section/hub/m_kit_wear"
+          }
+        },
+        {
+          "model": "models/kit/hub_wind_probe_windsock.glb",
+          "name": "riggs/dev_section/hub/wind_probe_windsock",
+          "materials": {
+            "kit_paint_orange": "riggs/dev_section/hub/m_kit_paint_orange",
+            "kit_fabric_white": "riggs/dev_section/hub/m_kit_fabric_white",
+            "kit_galv": "riggs/dev_section/hub/m_kit_galv",
+            "kit_kb_concrete": "riggs/dev_section/hub/m_kit_kb_concrete"
+          }
+        },
+        {
+          "model": "models/sky/sky_dome_1800.glb",
+          "name": "riggs/dev_section/sky/sky_dome_day",
+          "materials": {
+            "sky_dome": "riggs/dev_section/sky/m_sky_byid_day"
+          }
+        },
+        {
+          "model": "models/sky/sky_dome_1800.glb",
+          "name": "riggs/dev_section/sky/sky_dome_proc_day",
+          "materials": {
+            "sky_dome": "riggs/dev_section/sky/m_sky_procedural_proc_day"
+          }
+        },
+        {
+          "model": "models/sky/sky_dome_1800.glb",
+          "name": "riggs/dev_section/sky/sky_dome_proc_day_dim",
+          "materials": {
+            "sky_dome": "riggs/dev_section/sky/m_sky_procedural_proc_day_dim"
+          }
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_arrowhead.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_arrowhead",
+          "materials": {
+            "thankyou_mural_arrowhead": "riggs/dev_section/hub/thankyou/m_mural_arrowhead",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_hellforge.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_hellforge",
+          "materials": {
+            "thankyou_mural_hellforge": "riggs/dev_section/hub/thankyou/m_mural_hellforge",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_deckcrew.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_deckcrew",
+          "materials": {
+            "thankyou_mural_deckcrew": "riggs/dev_section/hub/thankyou/m_mural_deckcrew",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_hd2community.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_hd2community",
+          "materials": {
+            "thankyou_mural_hd2community": "riggs/dev_section/hub/thankyou/m_mural_hd2community",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_contentcreators.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_contentcreators",
+          "materials": {
+            "thankyou_mural_contentcreators": "riggs/dev_section/hub/thankyou/m_mural_contentcreators",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_mural_arsenal.glb",
+          "name": "riggs/dev_section/hub/thankyou/mural_arsenal",
+          "materials": {
+            "thankyou_mural_arsenal": "riggs/dev_section/hub/thankyou/m_mural_arsenal",
+            "thankyou_mural_back": "riggs/dev_section/hub/thankyou/m_mural_back"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/thankyou_plinth.glb",
+          "name": "riggs/dev_section/hub/thankyou/plinth",
+          "materials": {
+            "thankyou_plinth_hub_steel": "riggs/dev_section/hub/m_hub_steel"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "model": "models/thankyou/P_flag_turkey_chain.glb",
+          "name": "riggs/dev_section/hub/thankyou/flag_turkey",
+          "materials": {
+            "thankyou_flag_turkey": "riggs/dev_section/hub/thankyou/m_flag_turkey",
+            "thankyou_pole_steel": "riggs/dev_section/hub/m_hub_steel",
+            "thankyou_pole_gold": "riggs/dev_section/hub/thankyou/m_pole_gold",
+            "thankyou_flag_rope": "riggs/dev_section/hub/thankyou/m_flag_rope"
+          },
+          "lods": [
+            1.0,
+            0.1,
+            0.02
+          ]
+        },
+        {
+          "animations": "animations/windsock.json",
+          "unit": "riggs/dev_section/hub/wind_probe_windsock"
+        },
+        {
+          "animations": "animations/flag_turkey.json",
+          "unit": "riggs/dev_section/hub/thankyou/flag_turkey"
+        },
+        {
+          "type": "unit",
+          "copy": "0x5A9EF8D8508350E1",
+          "name": "riggs/dev_section/hub/razorwire"
+        }
+      ]
+    }
+  ]
+}

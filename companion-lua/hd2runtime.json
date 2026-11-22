@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "Developer Section companion",
+  "resource": "mods/riggs/dev_section_lua",
+  "guid": "auto",
+  "requires": {
+    "bingus": {
+      "min_release": 15,
+      "api": 1
+    },
+    "hd2runtime": {
+      "min_version": "0.28.0",
+      "api": 1,
+      "module": "mods/skyeshade/hd2runtime"
+    }
+  }
+}

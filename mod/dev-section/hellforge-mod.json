@@ -1,0 +1,9 @@
+{
+  "format": 1,
+  "id": "riggs.dev-section",
+  "name": "Developer Section",
+  "version": "0.3.0",
+  "description": "Developer Section 0.3.0: a dev room on the Super Destroyer and its hub to test weapons and stratagems freely: no damage, a frozen timer, no enemies, free stratagems, the support weapons and backpacks on racks, firing ranges, vehicles and a day sky. Open source.",
+  "gameplay": true,
+  "code": { "dll": "dev_section.dll", "sdk": 18 }
+}
